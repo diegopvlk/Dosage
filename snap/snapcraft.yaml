@@ -1,5 +1,5 @@
 name: dosage-tracker
-base: core24
+base: core26
 adopt-info: dosage-tracker
 grade: stable
 confinement: strict
@@ -13,7 +13,7 @@ parts:
   dosage-tracker:
     plugin: meson
     source: https://github.com/diegopvlk/Dosage.git
-    source-tag: "v1.9.4"
+    source-tag: "v2.1.11"
     build-environment:
       - GI_TYPELIB_PATH: $SNAP/gnome-platform/usr/lib/$CRAFT_ARCH_TRIPLET_BUILD_FOR/gjs/girepository-1.0:$GI_TYPELIB_PATH
     meson-parameters:
@@ -25,7 +25,7 @@ parts:
       sed -i -e 's|@GJS@|/snap/dosage-tracker/current/gnome-platform/usr/bin/gjs|g' src/io.github.diegopvlk.Dosage.in
     organize:
       snap/dosage-tracker/current: .
-    parse-info: [usr/share/appdata/io.github.diegopvlk.Dosage.appdata.xml]
+    parse-info: [usr/share/metainfo/io.github.diegopvlk.Dosage.appdata.xml]
     prime:
       - -snap/dosage-tracker
 
