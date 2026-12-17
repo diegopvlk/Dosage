@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-02-09 23:53+0000\n"
 "Last-Translator: Sabri Ünal <yakushabb@gmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/dosage/dosage/tr/"
@@ -25,7 +25,7 @@ msgstr ""
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Doz"
@@ -54,7 +54,7 @@ msgstr "Bildirimler - Doğru zamanda hatırlatıcılar"
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:28
 msgid "History — See which medications you took, skipped or missed"
 msgstr ""
-"Geçmiş - Hangi ilaçları aldığınızı, atladığınızı yada unuttuğunuzu görün"
+"Geçmiş - Hangi ilaçları aldığınızı, atladığınızı ya da unuttuğunuzu görün"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:29
 msgid "Dosage management — Multiple doses with different times"
@@ -189,7 +189,7 @@ msgstr "gün bırak"
 msgid "As Needed"
 msgstr "Gerektiğinde"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Süre"
 
@@ -197,7 +197,7 @@ msgstr "Süre"
 msgid "Started on"
 msgstr "Başlangıç"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "Başlangıç"
 
@@ -205,7 +205,7 @@ msgstr "Başlangıç"
 msgid "Ended on"
 msgstr "Sona erdi"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "Bitiş"
 
@@ -336,7 +336,7 @@ msgstr "%s silinecek"
 msgid "Cancel"
 msgstr "İptal"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Sil"
 
@@ -353,12 +353,12 @@ msgstr "Hap"
 msgid "Accept to allow running in the background and receive notifications"
 msgstr "Arka planda çalışmaya izin vermeyi ve bildirim almayı kabul et"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "Bir Hata Oluştu"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Kapat"
 
@@ -371,7 +371,7 @@ msgstr "Dozu Kaldır"
 msgid "Change Time"
 msgstr "Zamanı Değiştir"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
 msgstr "Dozu Değiştir"
 
@@ -412,7 +412,7 @@ msgstr "Bitiş Tarihi"
 msgid "Next Dose"
 msgstr "Sonraki Doz"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Hatırlatıcı"
 
@@ -421,59 +421,59 @@ msgstr "Hatırlatıcı"
 msgid "You have treatments low in stock"
 msgstr "Stok sayısı azalmış ilaçlarınız var"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "Tümünü Göster"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "Daha Azını Göster"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "Sonuç Bulunamadı"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
 msgstr "Geçmiş Yok"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
 msgstr "İlaç Yok"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "Bugünlük Her Şey Bitti"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Onayla"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "Tümünü Onayla"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Atla"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "Tümünü Atla"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "ve %d daha"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "Tek Seferlik Giriş"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Çık"
 
@@ -557,7 +557,7 @@ msgstr "Alternatif Yuvarlak Hap"
 
 #: data/ui/med-dialog.blp:306
 msgid "Ampoule"
-msgstr "Ampül"
+msgstr "Ampul"
 
 #: data/ui/med-dialog.blp:322
 msgid "Injection"
@@ -603,84 +603,84 @@ msgstr "Gün Seç"
 msgid "Choose Day"
 msgstr "Günü Seç"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "Döngüyü Değiştir"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "Aktif Günler"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "Aktif Olmayan Günler"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "Bugün Döngü Günü…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "Bildirim Önceliğini Artır"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr ""
 "Masaüstünde bildirimin tam ekran kipinde ya da 'Rahatsız Etme' kipi etkin "
 "olsa bile gösterilmesini sağlar"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "Yinelenen Bildirimler"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Onaylanana ya da atlanana kadar yeniden bildir"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "Aralık (Dakika Olarak)"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Envanter"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "Stoğunuzu yönetin"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
 msgstr "Geçerli"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "Bana Hatırlat"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
 msgstr "Yeniden Doldurma Miktarı"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Başlangıç ve bitiş tarihi belirle"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "Tarih Seç"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "Onaylandı Olarak İmle"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
 msgstr ""
-"Elle olarak onaylanmamışsa ya da atlanmışsa, geçmişte onaylanmış olarak "
+"Elle onaylanmamış ya da atlanmamışsa, geçmişte onaylanmış olarak "
 "kaydedilecek ve etkinleştirilmişse stok azaltılacak"
 
 #: data/ui/one-time-dialog.blp:44

@@ -7,11 +7,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-10-02 21:10+0000\n"
 "Last-Translator: Pavel Borecki <pavel.borecki@gmail.com>\n"
-"Language-Team: Czech <https://hosted.weblate.org/projects/dosage/dosage/cs/>"
-"\n"
+"Language-Team: Czech <https://hosted.weblate.org/projects/dosage/dosage/cs/"
+">\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,7 +23,7 @@ msgstr ""
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Dávkování"
@@ -53,7 +53,7 @@ msgstr "Upomínky – dostávejte připomínky ve správný čas"
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:28
 msgid "History — See which medications you took, skipped or missed"
 msgstr ""
-"Historie – sledujete které léky jste si vzali, které jste vynechali a na "
+"Historie – sledujte, které léky jste si vzali, které jste vynechali a na "
 "které jste zapomněli"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:29
@@ -73,7 +73,7 @@ msgstr "Barva a ikona – odlište od sebe své léčby"
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:32
 msgid "Inventory tracking — Monitor your stock and get reminded when it's low"
 msgstr ""
-"Správa lékárničky – sledujte své zásoby a dostaňte připomínku když vám "
+"Správa lékárničky – sledujte své zásoby a dostaňte připomínku, když vám "
 "začnou docházet"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:33
@@ -94,7 +94,7 @@ msgstr "Dávkování – okno „Upravit léčbu“ (ve světlém vzhledu)"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:59
 msgid "Dosage today window in dark theme"
-msgstr "Dávkování – okno \"Dnes\" (v tmavém vzhledu)"
+msgstr "Dávkování – okno „Dnes“ (v tmavém vzhledu)"
 
 #. TRANSLATORS: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.diegopvlk.Dosage.desktop.in:10
@@ -190,7 +190,7 @@ msgstr "den/dny/dnů ne"
 msgid "As Needed"
 msgstr "Dle potřeby"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Doba trvání"
 
@@ -198,7 +198,7 @@ msgstr "Doba trvání"
 msgid "Started on"
 msgstr "Zahájeno v"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "Začátek"
 
@@ -206,7 +206,7 @@ msgstr "Začátek"
 msgid "Ended on"
 msgstr "Ukončeno dne"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "Konec"
 
@@ -276,7 +276,7 @@ msgstr "Uložit"
 
 #: src/medDialog.js:114
 msgid "Copy"
-msgstr "kopie"
+msgstr "Kopie"
 
 #: src/medDialog.js:217
 msgid "Add Dose"
@@ -337,7 +337,7 @@ msgstr "%s bude smazáno"
 msgid "Cancel"
 msgstr "Zrušit"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Smazat"
 
@@ -353,14 +353,14 @@ msgstr "Pilulka(y)"
 #: src/prefsDialog.js:63
 msgid "Accept to allow running in the background and receive notifications"
 msgstr ""
-"Potvrďte abyste umožnili aplikaci běžet na pozadí a zobrazovat tak notifikace"
+"Potvrďte, abyste umožnili aplikaci běžet na pozadí a zobrazovat tak notifikace"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "Vyskytl se problém"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Zavřít"
 
@@ -373,7 +373,7 @@ msgstr "Odebrat dávku"
 msgid "Change Time"
 msgstr "Změnit čas"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
 msgstr "Změnit dávku"
 
@@ -416,7 +416,7 @@ msgstr "Až do"
 msgid "Next Dose"
 msgstr "Další dávka"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Připomínka"
 
@@ -425,49 +425,49 @@ msgstr "Připomínka"
 msgid "You have treatments low in stock"
 msgstr "Docházejí vám léky"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "Zobrazit vše"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "Zobrazit méně"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "Nenalezeny žádné výsledky"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
 msgstr "Žádná historie"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
 msgstr "Žádné léčby"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "Pro dnešek vše splněno"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Potvrdit"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "Potvrdit všechny"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Přeskočit"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "Přeskočit všechny"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
@@ -475,11 +475,11 @@ msgstr[0] "a ještě %d další"
 msgstr[1] "a ještě %d další"
 msgstr[2] "a ještě %d dalších"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "Jednorázový záznam"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Ukončit"
 
@@ -609,79 +609,79 @@ msgstr "Vybrat dny"
 msgid "Choose Day"
 msgstr "Vyberte den"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "Změnit cyklus"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "Aktivní dny"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "Neaktivní dny"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "Dnes je den cyklu…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "Zvýšit prioritu upomínky"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr ""
 "Zobrazit i přestože jiná aplikace zabírá celoobrazovkový režim a také "
 "nerespektovat režim „Nerušit“"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "Opakující se upomínky"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Upomínat znovu a znovu, dokud není potvrzeno nebo přeskočeno"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "Interval (v minutách)"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Inventář"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "Spravujte své zásoby"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
-msgstr "Momentálně"
+msgstr "Aktuální"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "Připomenout mi při"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
 msgstr "Množství v balení"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Nastavte počáteční a koncové datum"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "Vyberte datum"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "Označit jako potvrzeno"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -781,7 +781,7 @@ msgstr "Hledat"
 
 #: data/ui/window.blp:39
 msgid "Sort Treatments"
-msgstr "Seřadit léčby:"
+msgstr "Seřadit léčby"
 
 #: data/ui/window.blp:48
 msgid "Main Menu"
@@ -836,13 +836,13 @@ msgid "About Dosage"
 msgstr "O Dávkování"
 
 #~ msgid "Empty Treatments"
-#~ msgstr "Prázdné Léčby"
+#~ msgstr "Prázdné léčby"
 
 #~ msgid "Empty History"
-#~ msgstr "Prázdná Historie"
+#~ msgstr "Prázdná historie"
 
 #~ msgid "No Treatments Added"
-#~ msgstr "Zatím Nebyly Přidány Žádné Léčby"
+#~ msgstr "Zatím nebyly přidány žádné léčby"
 
 #~ msgctxt "shortcut window"
 #~ msgid "General"
@@ -856,10 +856,10 @@ msgstr "O Dávkování"
 #~ msgstr "Po jídle"
 
 #~ msgid "Refill Stock"
-#~ msgstr "Doplňování Zásob"
+#~ msgstr "Doplňování zásob"
 
 #~ msgid "Low Stock"
-#~ msgstr "Malá Zásoba"
+#~ msgstr "Malá zásoba"
 
 #~ msgid "Form"
 #~ msgstr "Forma"

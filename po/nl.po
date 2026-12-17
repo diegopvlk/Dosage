@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-04-06 11:26+0000\n"
 "Last-Translator: Philip Goto <philip.goto@gmail.com>\n"
 "Language-Team: Dutch <https://hosted.weblate.org/projects/dosage/dosage/nl/"
@@ -23,7 +23,7 @@ msgstr ""
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Dosering"
@@ -189,7 +189,7 @@ msgstr "dag(en) niet"
 msgid "As Needed"
 msgstr "Zo nodig"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Duur"
 
@@ -197,7 +197,7 @@ msgstr "Duur"
 msgid "Started on"
 msgstr "Begonnen op"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "Beginnen"
 
@@ -205,7 +205,7 @@ msgstr "Beginnen"
 msgid "Ended on"
 msgstr "Beëindigd op"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "Beëindigen"
 
@@ -277,7 +277,7 @@ msgstr "Opslaan"
 
 #: src/medDialog.js:114
 msgid "Copy"
-msgstr "Kopie"
+msgstr "Kopiëren"
 
 #: src/medDialog.js:217
 msgid "Add Dose"
@@ -338,7 +338,7 @@ msgstr "%s zal worden verwijderd"
 msgid "Cancel"
 msgstr "Annuleren"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Verwijderen"
 
@@ -357,12 +357,12 @@ msgstr ""
 "Accepteer om de app op de achter­grond te laten draaien en meldingen te "
 "ontvangen"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "Er is een probleem op­getreden"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Sluiten"
 
@@ -375,7 +375,7 @@ msgstr "Dosis verwijderen"
 msgid "Change Time"
 msgstr "Tijd wijzigen"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
 msgstr "Dosis wijzigen"
 
@@ -417,7 +417,7 @@ msgstr "Tot en met"
 msgid "Next Dose"
 msgstr "Volgende dosis"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Herinnering"
 
@@ -426,60 +426,60 @@ msgstr "Herinnering"
 msgid "You have treatments low in stock"
 msgstr "De voorraad van enkele medicatie is laag"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "Alles tonen"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "Minder tonen"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "Geen resultaten gevonden"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
 msgstr "Geen geschiedenis"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
 msgstr "Geen medicatie"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "Klaar voor vandaag"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Bevestigen"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "Alles bevestigen"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Overslaan"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "Alles over­slaan"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "en nog %d"
 msgstr[1] "en nog %d"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "Eenmalige invoer"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Afsluiten"
 
@@ -609,79 +609,79 @@ msgstr "Dagen kiezen"
 msgid "Choose Day"
 msgstr "Dag kiezen"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "Cyclus wijzigen"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "Innamedagen"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "Niet-innamedagen"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "Vandaag is een cyclusdag…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "Meldings­prioriteit verhogen"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr ""
 "Zorgt ervoor dat de melding op volledig scherm wordt weergegeven of zelfs "
 "als niet-storenstand is ingeschakeld"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "Meldingen herhalen"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Herhaal meldingen totdat ze bevestigd of overgeslagen zijn"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "Tussenpoos (in minuten)"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Voorraad"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "Beheer uw voorraad"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
 msgstr "Huidige voorraad"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "Herinner mij op"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
 msgstr "Bijvul­hoeveelheid"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Stel begin- en einddata in"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "Kies datum"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "Markeren als bevestigd"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -749,12 +749,12 @@ msgstr "Sneltoetsen"
 #: data/ui/shortcuts-dialog.blp:11
 msgctxt "shortcut window"
 msgid "Show/Hide 'As Needed'"
-msgstr "‘Indien nodig’ weergeven/verbergen"
+msgstr "‘Zo nodig’ weergeven/verbergen"
 
 #: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
 msgid "New One-Time Entry"
-msgstr "Nieuwe een­malige Invoer"
+msgstr "Nieuwe een­malige invoer"
 
 #: data/ui/shortcuts-dialog.blp:21
 msgctxt "shortcut window"
@@ -773,7 +773,7 @@ msgstr "Afsluiten"
 
 #: data/ui/window.blp:23
 msgid "Show/Hide 'As Needed'"
-msgstr "Toon/Verberg 'Zo nodig'"
+msgstr "Toon/verberg 'Zo nodig'"
 
 #: data/ui/window.blp:31
 msgid "Search"
@@ -817,7 +817,7 @@ msgstr "Resterende voorraad (aflopend)"
 
 #: data/ui/window.blp:318
 msgid "As Needed Last"
-msgstr "Indien nodig als laatste"
+msgstr "Zo nodig als laatste"
 
 #: data/ui/window.blp:324
 msgid "Ended Last"
@@ -825,7 +825,7 @@ msgstr "Beëindigd als laatste"
 
 #: data/ui/window.blp:330
 msgid "As Needed/Ended Last"
-msgstr "Indien nodig/beëindigd als laatste"
+msgstr "Zo nodig/beëindigd als laatste"
 
 #: data/ui/window.blp:343
 msgid "Keyboard Shortcuts"
@@ -836,13 +836,13 @@ msgid "About Dosage"
 msgstr "Over Dosering"
 
 #~ msgid "Empty Treatments"
-#~ msgstr "Lege Medicatielijst"
+#~ msgstr "Lege medicatielijst"
 
 #~ msgid "Empty History"
-#~ msgstr "Er Is Geen Geschiedenis"
+#~ msgstr "Er is geen geschiedenis"
 
 #~ msgid "No Treatments Added"
-#~ msgstr "Geen Behandelingen Toegevoegd"
+#~ msgstr "Geen behandelingen toegevoegd"
 
 #~ msgctxt "shortcut window"
 #~ msgid "General"
@@ -856,10 +856,10 @@ msgstr "Over Dosering"
 #~ msgstr "Na de maaltijd"
 
 #~ msgid "Refill Stock"
-#~ msgstr "Voorraad Bijvullen"
+#~ msgstr "Voorraad bijvullen"
 
 #~ msgid "Low Stock"
-#~ msgstr "Weinig Voorraad"
+#~ msgstr "Weinig voorraad"
 
 #~ msgid "Form"
 #~ msgstr "Vorm"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-04-17 12:39+0000\n"
 "Last-Translator: Arif Budiman <arifpedia@gmail.com>\n"
 "Language-Team: Indonesian <https://hosted.weblate.org/projects/dosage/dosage/"
@@ -23,14 +23,14 @@ msgstr ""
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Dosis"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:21
 msgid "Keep track of your treatments"
-msgstr "Pantau perawatan Anda"
+msgstr "Pantau perawatan anda"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:24
 msgid ""
@@ -67,12 +67,12 @@ msgstr ""
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:31
 msgid "Color and icon — Give a shape for your treatment"
-msgstr "Warna dan ikon — Beri tampilan pada perawatan Anda"
+msgstr "Warna dan ikon — Beri tampilan pada perawatan anda"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:32
 msgid "Inventory tracking — Monitor your stock and get reminded when it's low"
 msgstr ""
-"Pelacakan inventaris — Pantau stok Anda dan dapatkan pengingat saat stok "
+"Pelacakan inventaris — Pantau stok anda dan dapatkan pengingat saat stok "
 "menipis"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:33
@@ -98,7 +98,7 @@ msgstr "Jendela hari ini Dosis dalam tema gelap"
 #. TRANSLATORS: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.diegopvlk.Dosage.desktop.in:10
 msgid "Medication;Tracker;Reminder;Today;Treatments;Pill;Drug;Remedy;"
-msgstr "Obat;Pelacak;Pengingat;Hari Ini;Perawatan;Pil;Obat-obatan;Obat;"
+msgstr "Obat;Pelacak;Pengingat;Hari ini;Perawatan;Pil;Obat-obatan;Obat;"
 
 #: src/utils/getHistoryExportFile.js:10 src/utils/getHistoryExportFile.js:81
 #: data/ui/one-time-dialog.blp:232
@@ -126,7 +126,7 @@ msgstr "Status"
 
 #: src/utils/getHistoryExportFile.js:10 src/utils/getHistoryExportFile.js:81
 msgid "Time Confirmed"
-msgstr "Waktu Dikonfirmasi"
+msgstr "Waktu dikonfirmasi"
 
 #: src/utils/getHistoryExportFile.js:38 src/utils/getHistoryExportFile.js:117
 #: src/editHistDialog.js:68 src/historyFactory.js:186
@@ -148,12 +148,12 @@ msgstr "Dikonfirmasi"
 #: src/utils/getHistoryExportFile.js:52 src/utils/getHistoryExportFile.js:134
 #: src/editHistDialog.js:56 src/historyFactory.js:178
 msgid "Auto-Confirmed"
-msgstr "Dikonfirmasi Otomatis"
+msgstr "Dikonfirmasi otomatis"
 
 #: src/utils/getHistoryExportFile.js:55 src/utils/getHistoryExportFile.js:138
 #: src/editHistDialog.js:74
 msgid "Time Unknown"
-msgstr "Waktu Tidak Diketahui"
+msgstr "Waktu tidak diketahui"
 
 #. TRANSLATORS: Context: 1 Pill at 19:00
 #: src/utils/getTreatmentsExportFile.js:69
@@ -172,7 +172,7 @@ msgstr "Harian"
 #: src/utils/getTreatmentsExportFile.js:102 src/medDialog.js:428
 #: data/ui/med-dialog.blp:459
 msgid "Day of Month"
-msgstr "Hari dalam Bulan"
+msgstr "Hari dalam bulan"
 
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:109
@@ -187,9 +187,9 @@ msgstr "hari istirahat"
 #: src/utils/getTreatmentsExportFile.js:122 src/todayFactory.js:41
 #: src/treatmentsFactory.js:300 data/ui/med-dialog.blp:461
 msgid "As Needed"
-msgstr "Sesuai Kebutuhan"
+msgstr "Sesuai kebutuhan"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Durasi"
 
@@ -197,7 +197,7 @@ msgstr "Durasi"
 msgid "Started on"
 msgstr "Dimulai pada"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "Mulai"
 
@@ -205,7 +205,7 @@ msgstr "Mulai"
 msgid "Ended on"
 msgstr "Berakhir pada"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "Akhir"
 
@@ -220,11 +220,11 @@ msgstr "Dibuat pada"
 
 #: src/utils/getTreatmentsExportFile.js:187
 msgid "Ongoing"
-msgstr "Sedang Berlangsung"
+msgstr "Sedang berlangsung"
 
 #: src/utils/getTreatmentsExportFile.js:188
 msgid "Non-scheduled"
-msgstr "Tidak Terjadwal"
+msgstr "Tidak terjadwal"
 
 #: src/utils/getTreatmentsExportFile.js:189
 msgid "Finished"
@@ -232,11 +232,11 @@ msgstr "Selesai"
 
 #: src/utils/locale.js:33
 msgid "Weekends"
-msgstr "Akhir Pekan"
+msgstr "Akhir pekan"
 
 #: src/utils/locale.js:35
 msgid "Weekdays"
-msgstr "Hari Kerja"
+msgstr "Hari kerja"
 
 #: src/utils/saveFiles.js:22 data/ui/window.blp:156
 msgid "History"
@@ -244,15 +244,15 @@ msgstr "Riwayat"
 
 #: src/editHistDialog.js:60 src/editHistDialog.js:89 src/editHistDialog.js:110
 msgid "Confirmed At"
-msgstr "Dikonfirmasi Pada"
+msgstr "Dikonfirmasi pada"
 
 #: src/editHistDialog.js:64 src/editHistDialog.js:114
 msgid "Skipped At"
-msgstr "Dilewati Pada"
+msgstr "Dilewati pada"
 
 #: src/historyFactory.js:47
 msgid "Select to be Removed"
-msgstr "Pilih untuk Dihapus"
+msgstr "Pilih untuk dihapus"
 
 #. TRANSLATORS: "Your Name <your@email.com>"
 #: src/main.js:66
@@ -261,11 +261,11 @@ msgstr "Arif Budiman <arifpedia@gmail.com>"
 
 #: src/main.js:69
 msgid "Thanks to These Projects!"
-msgstr "Terima Kasih kepada Proyek-Proyek Ini!"
+msgstr "Terima kasih kepada proyek-proyek ini!"
 
 #: src/medDialog.js:99
 msgid "Edit Treatment"
-msgstr "Edit Perawatan"
+msgstr "Edit perawatan"
 
 #: src/medDialog.js:100 data/ui/edit-hist-dialog.blp:30
 #: data/ui/preferences.blp:112 data/ui/preferences.blp:132
@@ -279,7 +279,7 @@ msgstr "Salin"
 
 #: src/medDialog.js:217
 msgid "Add Dose"
-msgstr "Tambah Dosis"
+msgstr "Tambah dosis"
 
 #: src/medDialog.js:419
 msgid "Choose"
@@ -291,7 +291,7 @@ msgstr "Hari"
 
 #: src/medDialog.js:456 data/ui/med-dialog.blp:458
 msgid "Specific Days"
-msgstr "Hari Tertentu"
+msgstr "Hari tertentu"
 
 #: src/medDialog.js:463 src/treatmentsFactory.js:297 data/ui/med-dialog.blp:460
 msgid "Cycle"
@@ -303,27 +303,27 @@ msgstr "Frekuensi"
 
 #: src/medDialog.js:500
 msgid "Empty Name"
-msgstr "Nama Kosong"
+msgstr "Nama kosong"
 
 #: src/medDialog.js:506
 msgid "Empty Unit"
-msgstr "Satuan Kosong"
+msgstr "Satuan kosong"
 
 #: src/medDialog.js:513
 msgid "Choose at Least One Day"
-msgstr "Pilih Minimal Satu Hari"
+msgstr "Pilih minimal satu hari"
 
 #: src/medDialog.js:527 src/oneTimeDialog.js:187
 msgid "Name Already on Treatment List"
-msgstr "Nama Sudah Ada dalam Daftar Perawatan"
+msgstr "Nama sudah ada dalam daftar perawatan"
 
 #: src/medDialog.js:542
 msgid "Duplicated Time"
-msgstr "Waktu Duplikat"
+msgstr "Waktu duplikat"
 
 #: src/medDialog.js:583
 msgid "Are You Sure?"
-msgstr "Anda Yakin?"
+msgstr "Anda yakin?"
 
 #. TRANSLATORS: %s is a placeholder for the name of the treatment
 #: src/medDialog.js:585
@@ -336,7 +336,7 @@ msgstr "%s akan dihapus"
 msgid "Cancel"
 msgstr "Batal"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Hapus"
 
@@ -354,32 +354,32 @@ msgid "Accept to allow running in the background and receive notifications"
 msgstr ""
 "Terima untuk mengizinkan berjalan di latar belakang dan menerima notifikasi"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
-msgstr "Terjadi Masalah"
+msgstr "Terjadi masalah"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Tutup"
 
 #: src/timeDoseRow.js:34
 msgid "Remove Dose"
-msgstr "Hapus Dosis"
+msgstr "Hapus dosis"
 
 #: src/timeDoseRow.js:40 data/ui/edit-hist-dialog.blp:90
 #: data/ui/one-time-dialog.blp:210
 msgid "Change Time"
-msgstr "Ubah Waktu"
+msgstr "Ubah waktu"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
-msgstr "Ubah Dosis"
+msgstr "Ubah dosis"
 
 #: src/treatmentsFactory.js:98 src/treatmentsFactory.js:128
 #: data/ui/refill-dialog.blp:7
 msgid "Refill"
-msgstr "Isi Ulang"
+msgstr "Isi ulang"
 
 #: src/treatmentsFactory.js:127
 msgid "Edit"
@@ -398,7 +398,7 @@ msgstr "Opsi"
 #, javascript-format
 msgid "%d Remaining"
 msgid_plural "%d Remaining"
-msgstr[0] "%d Tersisa"
+msgstr[0] "%d tersisa"
 
 #. TRANSLATORS: label for when duration is enabled
 #: src/treatmentsFactory.js:256
@@ -411,9 +411,9 @@ msgstr "Hingga"
 
 #: src/treatmentsFactory.js:285 src/treatmentsFactory.js:288
 msgid "Next Dose"
-msgstr "Dosis Berikutnya"
+msgstr "Dosis berikutnya"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Pengingat"
 
@@ -422,69 +422,69 @@ msgstr "Pengingat"
 msgid "You have treatments low in stock"
 msgstr "Anda memiliki perawatan dengan stok menipis"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
-msgstr "Tampilkan Semua"
+msgstr "Tampilkan semua"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
-msgstr "Tampilkan Lebih Sedikit"
+msgstr "Tampilkan lebih sedikit"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
-msgstr "Tidak Ada Hasil Ditemukan"
+msgstr "Tidak ada hasil ditemukan"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
-msgstr "Tidak Ada Riwayat"
+msgstr "Tidak ada riwayat"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
-msgstr "Tidak Ada Perawatan"
+msgstr "Tidak ada perawatan"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
-msgstr "Semua Selesai untuk Hari Ini"
+msgstr "Semua selesai untuk hari ini"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Konfirmasi"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
-msgstr "Konfirmasi Semua"
+msgstr "Konfirmasi semua"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Lewati"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
-msgstr "Lewati Semua"
+msgstr "Lewati semua"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "dan %d lainnya"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
-msgstr "Entri Satu Kali"
+msgstr "Entri satu kali"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Keluar"
 
 #: data/ui/edit-hist-dialog.blp:7
 msgid "Edit Entry"
-msgstr "Edit Entri"
+msgstr "Edit entri"
 
 #: data/ui/med-dialog.blp:7
 msgid "New Treatment"
-msgstr "Perawatan Baru"
+msgstr "Perawatan baru"
 
 #: data/ui/med-dialog.blp:31 data/ui/window.blp:283
 msgid "Add"
@@ -542,7 +542,7 @@ msgstr "Pil"
 
 #: data/ui/med-dialog.blp:242
 msgid "Alternative Pill"
-msgstr "Pil Alternatif"
+msgstr "Pil alternatif"
 
 #: data/ui/med-dialog.blp:258
 msgid "Capsule"
@@ -550,11 +550,11 @@ msgstr "Kapsul"
 
 #: data/ui/med-dialog.blp:274
 msgid "Round Pill"
-msgstr "Pil Bulat"
+msgstr "Pil bulat"
 
 #: data/ui/med-dialog.blp:290
 msgid "Alternative Round Pill"
-msgstr "Pil Bulat Alternatif"
+msgstr "Pil bulat alternatif"
 
 #: data/ui/med-dialog.blp:306
 msgid "Ampoule"
@@ -566,19 +566,19 @@ msgstr "Suntikan"
 
 #: data/ui/med-dialog.blp:338
 msgid "Square Pill"
-msgstr "Pil Kotak"
+msgstr "Pil kotak"
 
 #: data/ui/med-dialog.blp:354
 msgid "Alternative Square Pill"
-msgstr "Pil Kotak Alternatif"
+msgstr "Pil kotak alternatif"
 
 #: data/ui/med-dialog.blp:370
 msgid "Triangle pill"
-msgstr "Pil Segitiga"
+msgstr "Pil segitiga"
 
 #: data/ui/med-dialog.blp:386
 msgid "Alternative Triangle Pill"
-msgstr "Pil Segitiga Alternatif"
+msgstr "Pil segitiga alternatif"
 
 #: data/ui/med-dialog.blp:402
 msgid "Bottle"
@@ -594,87 +594,87 @@ msgstr "Ramuan"
 
 #: data/ui/med-dialog.blp:457
 msgid "Every Day"
-msgstr "Setiap Hari"
+msgstr "Setiap hari"
 
 #: data/ui/med-dialog.blp:473
 msgid "Choose Days"
-msgstr "Pilih Hari-Hari"
+msgstr "Pilih hari-hari"
 
 #: data/ui/med-dialog.blp:572
 msgid "Choose Day"
-msgstr "Pilih Hari"
+msgstr "Pilih hari"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
-msgstr "Ubah Siklus"
+msgstr "Ubah siklus"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
-msgstr "Hari Aktif"
+msgstr "Hari aktif"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
-msgstr "Hari Tidak Aktif"
+msgstr "Hari tidak aktif"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
-msgstr "Hari Ini adalah Hari Siklus ke…"
+msgstr "Hari ini adalah hari siklus ke…"
+
+#: data/ui/med-dialog.blp:688
+msgid "Increase Notification Priority"
+msgstr "Tingkatkan prioritas notifikasi"
+
+#: data/ui/med-dialog.blp:689
+msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
+msgstr "Tampilkan dalam mode layar penuh atau saat 'Jangan ganggu' diaktifkan"
+
+#: data/ui/med-dialog.blp:693
+msgid "Recurring Notifications"
+msgstr "Notifikasi berulang"
 
 #: data/ui/med-dialog.blp:694
-msgid "Increase Notification Priority"
-msgstr "Tingkatkan Prioritas Notifikasi"
-
-#: data/ui/med-dialog.blp:695
-msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
-msgstr "Tampilkan dalam mode layar penuh atau saat 'Jangan Ganggu' diaktifkan"
-
-#: data/ui/med-dialog.blp:699
-msgid "Recurring Notifications"
-msgstr "Notifikasi Berulang"
-
-#: data/ui/med-dialog.blp:700
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Beritahu ulang hingga dikonfirmasi atau dilewati"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
-msgstr "Interval dalam Menit"
+msgstr "Interval dalam menit"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Inventaris"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
-msgstr "Kelola stok Anda"
+msgstr "Kelola stok anda"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
-msgstr "Saat Ini"
+msgstr "Saat ini"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
-msgstr "Ingatkan Saya Pada"
+msgstr "Ingatkan saya pada"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
-msgstr "Jumlah Isi Ulang"
+msgstr "Jumlah isi ulang"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Tetapkan tanggal mulai dan berakhir"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
-msgstr "Pilih Tanggal"
+msgstr "Pilih tanggal"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
-msgstr "Tandai sebagai Dikonfirmasi"
+msgstr "Tandai sebagai dikonfirmasi"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -684,7 +684,7 @@ msgstr ""
 
 #: data/ui/one-time-dialog.blp:44
 msgid "From Treatment List"
-msgstr "Dari Daftar Perawatan"
+msgstr "Dari daftar perawatan"
 
 #: data/ui/one-time-dialog.blp:182
 msgid "Amount"
@@ -696,11 +696,11 @@ msgstr "Preferensi"
 
 #: data/ui/preferences.blp:17
 msgid "Auto-Start at Login"
-msgstr "Mulai Otomatis saat Login"
+msgstr "Mulai otomatis saat login"
 
 #: data/ui/preferences.blp:28
 msgid "Auto-Clear History"
-msgstr "Hapus Riwayat Otomatis"
+msgstr "Hapus riwayat otomatis"
 
 #: data/ui/preferences.blp:29
 msgid "Keeps a maximum of 30 days"
@@ -708,7 +708,7 @@ msgstr "Menyimpan maksimal 30 hari"
 
 #: data/ui/preferences.blp:40
 msgid "Low Stock Notification"
-msgstr "Notifikasi Stok Menipis"
+msgstr "Notifikasi stok menipis"
 
 #: data/ui/preferences.blp:41
 msgid "Send reminders when treatments are low in stock"
@@ -716,11 +716,11 @@ msgstr "Kirim pengingat saat perawatan stoknya menipis"
 
 #: data/ui/preferences.blp:52
 msgid "Notification Sound"
-msgstr "Suara Notifikasi"
+msgstr "Suara notifikasi"
 
 #: data/ui/preferences.blp:63
 msgid "Notification Buttons"
-msgstr "Tombol Notifikasi"
+msgstr "Tombol notifikasi"
 
 #: data/ui/preferences.blp:64
 msgid "Show or hide confirm/skip"
@@ -728,11 +728,11 @@ msgstr "Tampilkan atau sembunyikan konfirmasi/lewati"
 
 #: data/ui/preferences.blp:98
 msgid "Export History As"
-msgstr "Ekspor Riwayat Sebagai"
+msgstr "Ekspor riwayat sebagai"
 
 #: data/ui/preferences.blp:121
 msgid "Export Treatments As"
-msgstr "Ekspor Perawatan Sebagai"
+msgstr "Ekspor perawatan sebagai"
 
 #: data/ui/shortcuts-dialog.blp:8
 msgid "Shortcuts"
@@ -741,22 +741,22 @@ msgstr "Pintasan"
 #: data/ui/shortcuts-dialog.blp:11
 msgctxt "shortcut window"
 msgid "Show/Hide 'As Needed'"
-msgstr "Tampilkan/Sembunyikan 'Sesuai Kebutuhan'"
+msgstr "Tampilkan/sembunyikan 'Sesuai kebutuhan'"
 
 #: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
 msgid "New One-Time Entry"
-msgstr "Entri Satu Kali Baru"
+msgstr "Entri satu kali baru"
 
 #: data/ui/shortcuts-dialog.blp:21
 msgctxt "shortcut window"
 msgid "Add New Treatment"
-msgstr "Tambah Perawatan Baru"
+msgstr "Tambah perawatan baru"
 
 #: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
 msgid "Show Shortcuts"
-msgstr "Tampilkan Pintasan"
+msgstr "Tampilkan pintasan"
 
 #: data/ui/shortcuts-dialog.blp:31
 msgctxt "shortcut window"
@@ -765,7 +765,7 @@ msgstr "Keluar"
 
 #: data/ui/window.blp:23
 msgid "Show/Hide 'As Needed'"
-msgstr "Tampilkan/Sembunyikan 'Sesuai Kebutuhan'"
+msgstr "Tampilkan/sembunyikan 'Sesuai kebutuhan'"
 
 #: data/ui/window.blp:31
 msgid "Search"
@@ -773,11 +773,11 @@ msgstr "Cari"
 
 #: data/ui/window.blp:39
 msgid "Sort Treatments"
-msgstr "Urutkan Perawatan"
+msgstr "Urutkan perawatan"
 
 #: data/ui/window.blp:48
 msgid "Main Menu"
-msgstr "Menu Utama"
+msgstr "Menu utama"
 
 #: data/ui/window.blp:61
 msgid "Search…"
@@ -785,43 +785,43 @@ msgstr "Cari…"
 
 #: data/ui/window.blp:71
 msgid "Today"
-msgstr "Hari Ini"
+msgstr "Hari ini"
 
 #: data/ui/window.blp:117 data/ui/window.blp:210
 msgid "Unselect"
-msgstr "Batalkan Pilihan"
+msgstr "Batalkan pilihan"
 
 #: data/ui/window.blp:220
 msgid "Remove Entries"
-msgstr "Hapus Entri"
+msgstr "Hapus entri"
 
 #: data/ui/window.blp:300
 msgid "Name Ascending"
-msgstr "Nama Urut Naik"
+msgstr "Nama urut naik"
 
 #: data/ui/window.blp:306
 msgid "Remaining Stock (Lowest First)"
-msgstr "Stok Tersisa (Terendah Lebih Dulu)"
+msgstr "Stok tersisa (terendah lebih dulu)"
 
 #: data/ui/window.blp:312
 msgid "Remaining Stock (Highest First)"
-msgstr "Stok Tersisa (Tertinggi Lebih Dulu)"
+msgstr "Stok tersisa (tertinggi lebih dulu)"
 
 #: data/ui/window.blp:318
 msgid "As Needed Last"
-msgstr "Sesuai Kebutuhan di Akhir"
+msgstr "Sesuai kebutuhan di akhir"
 
 #: data/ui/window.blp:324
 msgid "Ended Last"
-msgstr "Sudah Berakhir di Akhir"
+msgstr "Sudah berakhir di akhir"
 
 #: data/ui/window.blp:330
 msgid "As Needed/Ended Last"
-msgstr "Sesuai Kebutuhan/Sudah Berakhir di Akhir"
+msgstr "Sesuai kebutuhan/sudah berakhir di akhir"
 
 #: data/ui/window.blp:343
 msgid "Keyboard Shortcuts"
-msgstr "Pintasan Keyboard"
+msgstr "Pintasan keyboard"
 
 #: data/ui/window.blp:348
 msgid "About Dosage"

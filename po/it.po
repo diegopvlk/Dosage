@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-01-25 07:48+0000\n"
 "Last-Translator: albanobattistella <albano_battistella@hotmail.com>\n"
 "Language-Team: Italian <https://hosted.weblate.org/projects/dosage/dosage/it/"
@@ -23,7 +23,7 @@ msgstr ""
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Dosaggio"
@@ -126,7 +126,7 @@ msgstr "Stato"
 
 #: src/utils/getHistoryExportFile.js:10 src/utils/getHistoryExportFile.js:81
 msgid "Time Confirmed"
-msgstr "Orario Confermati"
+msgstr "Orario confermato"
 
 #: src/utils/getHistoryExportFile.js:38 src/utils/getHistoryExportFile.js:117
 #: src/editHistDialog.js:68 src/historyFactory.js:186
@@ -148,12 +148,12 @@ msgstr "Confermato"
 #: src/utils/getHistoryExportFile.js:52 src/utils/getHistoryExportFile.js:134
 #: src/editHistDialog.js:56 src/historyFactory.js:178
 msgid "Auto-Confirmed"
-msgstr "Confermato Automaticamente"
+msgstr "Confermato automaticamente"
 
 #: src/utils/getHistoryExportFile.js:55 src/utils/getHistoryExportFile.js:138
 #: src/editHistDialog.js:74
 msgid "Time Unknown"
-msgstr "Orario Sconosciuto"
+msgstr "Orario sconosciuto"
 
 #. TRANSLATORS: Context: 1 Pill at 19:00
 #: src/utils/getTreatmentsExportFile.js:69
@@ -172,7 +172,7 @@ msgstr "Giornaliero"
 #: src/utils/getTreatmentsExportFile.js:102 src/medDialog.js:428
 #: data/ui/med-dialog.blp:459
 msgid "Day of Month"
-msgstr "Giorno del Mese"
+msgstr "Giorno del mese"
 
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:109
@@ -187,9 +187,9 @@ msgstr "giorno(i) inattivo(i)"
 #: src/utils/getTreatmentsExportFile.js:122 src/todayFactory.js:41
 #: src/treatmentsFactory.js:300 data/ui/med-dialog.blp:461
 msgid "As Needed"
-msgstr "Secondo Necessità"
+msgstr "Secondo necessità"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Durata"
 
@@ -197,7 +197,7 @@ msgstr "Durata"
 msgid "Started on"
 msgstr "Iniziato il"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "Inizio"
 
@@ -205,7 +205,7 @@ msgstr "Inizio"
 msgid "Ended on"
 msgstr "Terminato il"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "Fine"
 
@@ -220,11 +220,11 @@ msgstr "Generato il"
 
 #: src/utils/getTreatmentsExportFile.js:187
 msgid "Ongoing"
-msgstr "In Corso"
+msgstr "In corso"
 
 #: src/utils/getTreatmentsExportFile.js:188
 msgid "Non-scheduled"
-msgstr "Non Pianificato"
+msgstr "Non pianificato"
 
 #: src/utils/getTreatmentsExportFile.js:189
 msgid "Finished"
@@ -232,11 +232,11 @@ msgstr "Finito"
 
 #: src/utils/locale.js:33
 msgid "Weekends"
-msgstr "Fine Settimana"
+msgstr "Fine settimana"
 
 #: src/utils/locale.js:35
 msgid "Weekdays"
-msgstr "Giorni Feriali"
+msgstr "Giorni feriali"
 
 #: src/utils/saveFiles.js:22 data/ui/window.blp:156
 msgid "History"
@@ -244,15 +244,15 @@ msgstr "Cronologia"
 
 #: src/editHistDialog.js:60 src/editHistDialog.js:89 src/editHistDialog.js:110
 msgid "Confirmed At"
-msgstr "Confermato a"
+msgstr "Confermato alle"
 
 #: src/editHistDialog.js:64 src/editHistDialog.js:114
 msgid "Skipped At"
-msgstr "Saltato a"
+msgstr "Saltato alle"
 
 #: src/historyFactory.js:47
 msgid "Select to be Removed"
-msgstr "Seleziona per Essere Rimosso"
+msgstr "Seleziona per essere rimosso"
 
 #. TRANSLATORS: "Your Name <your@email.com>"
 #: src/main.js:66
@@ -261,11 +261,11 @@ msgstr "Albano Battistella <albanobattistella@gmail.com>"
 
 #: src/main.js:69
 msgid "Thanks to These Projects!"
-msgstr "Grazie a Questi Progetti!"
+msgstr "Grazie a questi progetti!"
 
 #: src/medDialog.js:99
 msgid "Edit Treatment"
-msgstr "Modifica Trattamento"
+msgstr "Modifica trattamento"
 
 #: src/medDialog.js:100 data/ui/edit-hist-dialog.blp:30
 #: data/ui/preferences.blp:112 data/ui/preferences.blp:132
@@ -279,7 +279,7 @@ msgstr "Copia"
 
 #: src/medDialog.js:217
 msgid "Add Dose"
-msgstr "Aggiungi Dose"
+msgstr "Aggiungi dose"
 
 #: src/medDialog.js:419
 msgid "Choose"
@@ -291,7 +291,7 @@ msgstr "Giorno"
 
 #: src/medDialog.js:456 data/ui/med-dialog.blp:458
 msgid "Specific Days"
-msgstr "Giorni Specifici"
+msgstr "Giorni specifici"
 
 #: src/medDialog.js:463 src/treatmentsFactory.js:297 data/ui/med-dialog.blp:460
 msgid "Cycle"
@@ -303,27 +303,27 @@ msgstr "Frequenza"
 
 #: src/medDialog.js:500
 msgid "Empty Name"
-msgstr "Nome Vuoto"
+msgstr "Nome vuoto"
 
 #: src/medDialog.js:506
 msgid "Empty Unit"
-msgstr "Unità Vuota"
+msgstr "Unità vuota"
 
 #: src/medDialog.js:513
 msgid "Choose at Least One Day"
-msgstr "Scegli Almeno un Giorno"
+msgstr "Scegli almeno un giorno"
 
 #: src/medDialog.js:527 src/oneTimeDialog.js:187
 msgid "Name Already on Treatment List"
-msgstr "Nome Già Presente nell'Elenco dei Trattamenti"
+msgstr "Nome già presente nell'elenco dei trattamenti"
 
 #: src/medDialog.js:542
 msgid "Duplicated Time"
-msgstr "Tempo Duplicato"
+msgstr "Orario duplicato"
 
 #: src/medDialog.js:583
 msgid "Are You Sure?"
-msgstr "Sei Sicuro?"
+msgstr "Sei sicuro?"
 
 #. TRANSLATORS: %s is a placeholder for the name of the treatment
 #: src/medDialog.js:585
@@ -336,7 +336,7 @@ msgstr "%s verrà eliminato"
 msgid "Cancel"
 msgstr "Annulla"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Cancella"
 
@@ -353,27 +353,27 @@ msgstr "Pillola(e)"
 msgid "Accept to allow running in the background and receive notifications"
 msgstr "Accetta per consentire l'esecuzione in background e ricevere notifiche"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
-msgstr "Si è Verificato un Problema"
+msgstr "Si è verificato un problema"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Chiudi"
 
 #: src/timeDoseRow.js:34
 msgid "Remove Dose"
-msgstr "Rimuovi Dose"
+msgstr "Rimuovi dose"
 
 #: src/timeDoseRow.js:40 data/ui/edit-hist-dialog.blp:90
 #: data/ui/one-time-dialog.blp:210
 msgid "Change Time"
-msgstr "Cambia Orario"
+msgstr "Cambia orario"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
-msgstr "Cambia Dose"
+msgstr "Cambia dose"
 
 #: src/treatmentsFactory.js:98 src/treatmentsFactory.js:128
 #: data/ui/refill-dialog.blp:7
@@ -397,8 +397,8 @@ msgstr "Opzioni"
 #, javascript-format
 msgid "%d Remaining"
 msgid_plural "%d Remaining"
-msgstr[0] "%d Rimanenti"
-msgstr[1] "%d Rimanenti"
+msgstr[0] "%d rimanente"
+msgstr[1] "%d rimanenti"
 
 #. TRANSLATORS: label for when duration is enabled
 #: src/treatmentsFactory.js:256
@@ -411,9 +411,9 @@ msgstr "Fino a"
 
 #: src/treatmentsFactory.js:285 src/treatmentsFactory.js:288
 msgid "Next Dose"
-msgstr "Prossima Dose"
+msgstr "Prossima dose"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Promemoria"
 
@@ -422,70 +422,70 @@ msgstr "Promemoria"
 msgid "You have treatments low in stock"
 msgstr "Hai trattamenti in esaurimento"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
-msgstr "Mostra Tutto"
+msgstr "Mostra tutto"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
-msgstr "Mostra Meno"
+msgstr "Mostra meno"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
-msgstr "Nessun Risultato Trovato"
+msgstr "Nessun risultato trovato"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
 msgstr "Nessuna cronologia"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
 msgstr "Nessun trattamento"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
-msgstr "Tutto Fatto per Oggi"
+msgstr "Tutto fatto per oggi"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Conferma"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
-msgstr "Conferma Tutto"
+msgstr "Conferma tutto"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Salta"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
-msgstr "Salta Tutto"
+msgstr "Salta tutto"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "e %d in più"
 msgstr[1] "e %d in più"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
-msgstr "Unica Voce"
+msgstr "Voce una tantum"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Esci"
 
 #: data/ui/edit-hist-dialog.blp:7
 msgid "Edit Entry"
-msgstr "Modifica Voce"
+msgstr "Modifica voce"
 
 #: data/ui/med-dialog.blp:7
 msgid "New Treatment"
-msgstr "Nuovo Trattamento"
+msgstr "Nuovo trattamento"
 
 #: data/ui/med-dialog.blp:31 data/ui/window.blp:283
 msgid "Add"
@@ -543,7 +543,7 @@ msgstr "Pillola"
 
 #: data/ui/med-dialog.blp:242
 msgid "Alternative Pill"
-msgstr "Pillole Alternative"
+msgstr "Pillola alternativa"
 
 #: data/ui/med-dialog.blp:258
 msgid "Capsule"
@@ -551,11 +551,11 @@ msgstr "Capsula"
 
 #: data/ui/med-dialog.blp:274
 msgid "Round Pill"
-msgstr "Pillola Rotonda"
+msgstr "Pillola rotonda"
 
 #: data/ui/med-dialog.blp:290
 msgid "Alternative Round Pill"
-msgstr "Pillola Rotonda Alternativa"
+msgstr "Pillola rotonda alternativa"
 
 #: data/ui/med-dialog.blp:306
 msgid "Ampoule"
@@ -567,11 +567,11 @@ msgstr "Iniezione"
 
 #: data/ui/med-dialog.blp:338
 msgid "Square Pill"
-msgstr "Pillola Quadrata"
+msgstr "Pillola quadrata"
 
 #: data/ui/med-dialog.blp:354
 msgid "Alternative Square Pill"
-msgstr "Pillola Quadrata Alternativa"
+msgstr "Pillola quadrata alternativa"
 
 #: data/ui/med-dialog.blp:370
 msgid "Triangle pill"
@@ -579,7 +579,7 @@ msgstr "Pillola triangolare"
 
 #: data/ui/med-dialog.blp:386
 msgid "Alternative Triangle Pill"
-msgstr "Pillola Triangolare Alternativa"
+msgstr "Pillola triangolare alternativa"
 
 #: data/ui/med-dialog.blp:402
 msgid "Bottle"
@@ -595,89 +595,89 @@ msgstr "Pozione"
 
 #: data/ui/med-dialog.blp:457
 msgid "Every Day"
-msgstr "Ogni Giorno"
+msgstr "Ogni giorno"
 
 #: data/ui/med-dialog.blp:473
 msgid "Choose Days"
-msgstr "Scegli Giorni"
+msgstr "Scegli giorni"
 
 #: data/ui/med-dialog.blp:572
 msgid "Choose Day"
-msgstr "Scegli Giorno"
+msgstr "Scegli giorno"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
-msgstr "Cambia Ciclo"
+msgstr "Cambia ciclo"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
-msgstr "Giorni Attivi"
+msgstr "Giorni attivi"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
-msgstr "Giorni Inattivi"
+msgstr "Giorni inattivi"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
-msgstr "Oggi è il Giorno del Ciclo…"
+msgstr "Oggi è il giorno del ciclo…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
-msgstr "Aumenta la Priorità delle Notifiche"
+msgstr "Aumenta la priorità delle notifiche"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr ""
 "Mostra la notifica in modalità a schermo intero o anche se 'Non disturbare' "
 "è abilitato"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
-msgstr "Notifiche Ricorrenti"
+msgstr "Notifiche ricorrenti"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Rinotificare finché non viene confermato o saltato"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
-msgstr "Intervallo in Minuti"
+msgstr "Intervallo in minuti"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Inventario"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "Gestisci la tua scorta"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
 msgstr "Corrente"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "Ricordamelo a"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
-msgstr "Quantità di Rifornimento"
+msgstr "Quantità di rifornimento"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Impostare date di inizio e fine"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
-msgstr "Scegli Data"
+msgstr "Scegli data"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
-msgstr "Contrassegna come Confermato"
+msgstr "Contrassegna come confermato"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -687,7 +687,7 @@ msgstr ""
 
 #: data/ui/one-time-dialog.blp:44
 msgid "From Treatment List"
-msgstr "Dall'elenco dei Trattamenti"
+msgstr "Dall'elenco dei trattamenti"
 
 #: data/ui/one-time-dialog.blp:182
 msgid "Amount"
@@ -699,11 +699,11 @@ msgstr "Preferenze"
 
 #: data/ui/preferences.blp:17
 msgid "Auto-Start at Login"
-msgstr "Avvio Automatico al Login"
+msgstr "Avvio automatico al login"
 
 #: data/ui/preferences.blp:28
 msgid "Auto-Clear History"
-msgstr "Cancella Automaticamente la Cronologia"
+msgstr "Cancella automaticamente la cronologia"
 
 #: data/ui/preferences.blp:29
 msgid "Keeps a maximum of 30 days"
@@ -711,7 +711,7 @@ msgstr "Mantiene un massimo di 30 giorni"
 
 #: data/ui/preferences.blp:40
 msgid "Low Stock Notification"
-msgstr "Notifica di Scorte in Esaurimento"
+msgstr "Notifica di scorte in esaurimento"
 
 #: data/ui/preferences.blp:41
 msgid "Send reminders when treatments are low in stock"
@@ -719,11 +719,11 @@ msgstr "Invia promemoria quando i trattamenti sono in esaurimento"
 
 #: data/ui/preferences.blp:52
 msgid "Notification Sound"
-msgstr "Suono di Notifica"
+msgstr "Suono di notifica"
 
 #: data/ui/preferences.blp:63
 msgid "Notification Buttons"
-msgstr "Pulsanti di Notifica"
+msgstr "Pulsanti di notifica"
 
 #: data/ui/preferences.blp:64
 msgid "Show or hide confirm/skip"
@@ -731,11 +731,11 @@ msgstr "Mostra o nascondi conferma/salta"
 
 #: data/ui/preferences.blp:98
 msgid "Export History As"
-msgstr "Esporta Cronologia Come"
+msgstr "Esporta cronologia come"
 
 #: data/ui/preferences.blp:121
 msgid "Export Treatments As"
-msgstr "Esporta Trattamenti Come"
+msgstr "Esporta trattamenti come"
 
 #: data/ui/shortcuts-dialog.blp:8
 msgid "Shortcuts"
@@ -744,7 +744,7 @@ msgstr "Scorciatoie"
 #: data/ui/shortcuts-dialog.blp:11
 msgctxt "shortcut window"
 msgid "Show/Hide 'As Needed'"
-msgstr "Mostra/Nascondi 'Se necessario'"
+msgstr "Mostra/nascondi 'Secondo necessità'"
 
 #: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
@@ -754,7 +754,7 @@ msgstr "Nuova voce una tantum"
 #: data/ui/shortcuts-dialog.blp:21
 msgctxt "shortcut window"
 msgid "Add New Treatment"
-msgstr "Aggiungi Nuovo Trattamento"
+msgstr "Aggiungi nuovo trattamento"
 
 #: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
@@ -768,7 +768,7 @@ msgstr "Esci"
 
 #: data/ui/window.blp:23
 msgid "Show/Hide 'As Needed'"
-msgstr "Mostra/Nascondi 'Secondo Necessità'"
+msgstr "Mostra/nascondi 'Secondo necessità'"
 
 #: data/ui/window.blp:31
 msgid "Search"
@@ -776,11 +776,11 @@ msgstr "Cerca"
 
 #: data/ui/window.blp:39
 msgid "Sort Treatments"
-msgstr "Ordina Trattamenti"
+msgstr "Ordina trattamenti"
 
 #: data/ui/window.blp:48
 msgid "Main Menu"
-msgstr "Menu Principale"
+msgstr "Menu principale"
 
 #: data/ui/window.blp:61
 msgid "Search…"
@@ -796,31 +796,31 @@ msgstr "Deseleziona"
 
 #: data/ui/window.blp:220
 msgid "Remove Entries"
-msgstr "Rimuovi Voci"
+msgstr "Rimuovi voci"
 
 #: data/ui/window.blp:300
 msgid "Name Ascending"
-msgstr "Nome Crescente"
+msgstr "Nome crescente"
 
 #: data/ui/window.blp:306
 msgid "Remaining Stock (Lowest First)"
-msgstr "Scorta Rimanente (Quantità Minore Prima)"
+msgstr "Scorta rimanente (quantità minore prima)"
 
 #: data/ui/window.blp:312
 msgid "Remaining Stock (Highest First)"
-msgstr "Scorta Rimanente (Quantità Maggiore Prima)"
+msgstr "Scorta rimanente (quantità maggiore prima)"
 
 #: data/ui/window.blp:318
 msgid "As Needed Last"
-msgstr "Se necessario alla fine"
+msgstr "Secondo necessità alla fine"
 
 #: data/ui/window.blp:324
 msgid "Ended Last"
-msgstr "Ultimo terminato"
+msgstr "Terminati per ultimi"
 
 #: data/ui/window.blp:330
 msgid "As Needed/Ended Last"
-msgstr "Secondo necessità/Terminato per ultimo"
+msgstr "Secondo necessità/terminati per ultimi"
 
 #: data/ui/window.blp:343
 msgid "Keyboard Shortcuts"
@@ -831,13 +831,13 @@ msgid "About Dosage"
 msgstr "Informazioni su Dosaggio"
 
 #~ msgid "Empty Treatments"
-#~ msgstr "Nessun Trattamento"
+#~ msgstr "Nessun trattamento"
 
 #~ msgid "Empty History"
-#~ msgstr "Cronologia Vuota"
+#~ msgstr "Cronologia vuota"
 
 #~ msgid "No Treatments Added"
-#~ msgstr "Nessun Trattamento Aggiunto"
+#~ msgstr "Nessun trattamento aggiunto"
 
 #~ msgctxt "shortcut window"
 #~ msgid "General"
@@ -851,10 +851,10 @@ msgstr "Informazioni su Dosaggio"
 #~ msgstr "Dopo il pasto"
 
 #~ msgid "Refill Stock"
-#~ msgstr "Ricarica Scorta"
+#~ msgstr "Ricarica scorta"
 
 #~ msgid "Low Stock"
-#~ msgstr "Scorta Bassa"
+#~ msgstr "Scorta bassa"
 
 #~ msgid "Form"
 #~ msgstr "Modulo"

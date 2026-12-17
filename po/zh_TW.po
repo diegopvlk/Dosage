@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2025-03-17 10:10+0000\n"
 "Last-Translator: Chung-Wei Chung <webb790709@proton.me>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
@@ -23,7 +23,7 @@ msgstr ""
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "藥記"
@@ -152,10 +152,8 @@ msgstr "時間未知"
 
 #. TRANSLATORS: Context: 1 Pill at 19:00
 #: src/utils/getTreatmentsExportFile.js:69
-#, fuzzy
-#| msgid "Date"
 msgid "at"
-msgstr "日期"
+msgstr "於"
 
 #: src/utils/getTreatmentsExportFile.js:89 data/ui/med-dialog.blp:443
 msgid "Notes"
@@ -174,43 +172,37 @@ msgstr "每月第幾天"
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:109
 msgid "day(s) on"
-msgstr ""
+msgstr "天用藥"
 
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:111
 msgid "day(s) off"
-msgstr ""
+msgstr "天停藥"
 
 #: src/utils/getTreatmentsExportFile.js:122 src/todayFactory.js:41
 #: src/treatmentsFactory.js:300 data/ui/med-dialog.blp:461
 msgid "As Needed"
 msgstr "按需服用"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "期間"
 
 #: src/utils/getTreatmentsExportFile.js:135
-#, fuzzy
-#| msgid "Starts On"
 msgid "Started on"
-msgstr "開始日期"
+msgstr "開始於"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
-#, fuzzy
-#| msgid "Starts On"
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
-msgstr "開始日期"
+msgstr "開始"
 
 #: src/utils/getTreatmentsExportFile.js:138 src/treatmentsFactory.js:258
 msgid "Ended on"
 msgstr "結束於"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
-#, fuzzy
-#| msgid "Ends On"
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
-msgstr "結束日期"
+msgstr "結束"
 
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:44
 #: data/ui/window.blp:234
@@ -218,23 +210,20 @@ msgid "Treatments"
 msgstr "處方箋"
 
 #: src/utils/getTreatmentsExportFile.js:184
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "General"
 msgid "Generated on"
-msgstr "一般"
+msgstr "產生於"
 
 #: src/utils/getTreatmentsExportFile.js:187
 msgid "Ongoing"
-msgstr ""
+msgstr "進行中"
 
 #: src/utils/getTreatmentsExportFile.js:188
 msgid "Non-scheduled"
-msgstr ""
+msgstr "未排程"
 
 #: src/utils/getTreatmentsExportFile.js:189
 msgid "Finished"
-msgstr ""
+msgstr "已結束"
 
 #: src/utils/locale.js:33
 msgid "Weekends"
@@ -342,7 +331,7 @@ msgstr "%s 將被刪除"
 msgid "Cancel"
 msgstr "取消"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "刪除"
 
@@ -357,14 +346,14 @@ msgstr "顆"
 
 #: src/prefsDialog.js:63
 msgid "Accept to allow running in the background and receive notifications"
-msgstr "接受已允許在背景中執行和接收通知"
+msgstr "接受以允許在背景中執行和接收通知"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "發生問題"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "關閉"
 
@@ -377,11 +366,9 @@ msgstr "刪除劑量"
 msgid "Change Time"
 msgstr "更改時間"
 
-#: src/todayFactory.js:134
-#, fuzzy
-#| msgid "Change dose"
+#: src/todayFactory.js:135
 msgid "Change Dose"
-msgstr "改變劑量"
+msgstr "變更劑量"
 
 #: src/treatmentsFactory.js:98 src/treatmentsFactory.js:128
 #: data/ui/refill-dialog.blp:7
@@ -420,7 +407,7 @@ msgstr "直到"
 msgid "Next Dose"
 msgstr "下一劑量"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "提醒"
 
@@ -429,63 +416,59 @@ msgstr "提醒"
 msgid "You have treatments low in stock"
 msgstr "您的處方箋庫存偏低"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "顯示全部"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "顯示較少"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "沒有結果"
 
-#: src/window.js:649 src/window.js:1519
-#, fuzzy
-#| msgid "History"
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
-msgstr "歷史記錄"
+msgstr "沒有歷史記錄"
 
-#: src/window.js:819 data/ui/window.blp:260
-#, fuzzy
-#| msgid "Treatments"
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
-msgstr "處方箋"
+msgstr "沒有處方箋"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "今天的藥物已服用完畢"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "確認"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "確認全部"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "跳過"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "跳過全部"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
-msgstr[0] "增加 %d 更多"
+msgstr[0] "另外 %d 項"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "單次輸入"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "離開"
 
@@ -597,7 +580,7 @@ msgstr "藥瓶"
 
 #: data/ui/med-dialog.blp:418
 msgid "Drops"
-msgstr "點滴"
+msgstr "滴劑"
 
 #: data/ui/med-dialog.blp:434
 msgid "Potion"
@@ -615,77 +598,77 @@ msgstr "選擇星期"
 msgid "Choose Day"
 msgstr "選擇天數"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "更改週期"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "用藥天數"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "停藥天數"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "今天是第…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "提升通知優先權"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr "在全螢幕模式下顯示或是「禁止打擾」模式啟動時"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "重複通知"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "重複提醒直到已確認或是跳過"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "幾分鐘提醒一次"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "庫存"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "管理藥品庫存"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
 msgstr "現有"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "低於多少提醒"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
 msgstr "補充量"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "設定開始和結束日期"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "選擇日期"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "標記爲已確認"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -736,44 +719,31 @@ msgid "Show or hide confirm/skip"
 msgstr "顯示或隱藏確認/跳過"
 
 #: data/ui/preferences.blp:98
-#, fuzzy
-#| msgid "Export History as CSV"
 msgid "Export History As"
-msgstr "將歷史記錄輸出爲 CSV"
+msgstr "將歷史記錄匯出為"
 
 #: data/ui/preferences.blp:121
-#, fuzzy
-#| msgid "Empty Treatments"
 msgid "Export Treatments As"
-msgstr "沒有治療記錄"
+msgstr "將處方箋匯出為"
 
 #: data/ui/shortcuts-dialog.blp:8
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Show Shortcuts"
 msgid "Shortcuts"
-msgstr "顯示捷徑"
+msgstr "捷徑"
 
 #: data/ui/shortcuts-dialog.blp:11
-#, fuzzy
-#| msgid "Show/Hide 'As Needed'"
 msgctxt "shortcut window"
 msgid "Show/Hide 'As Needed'"
 msgstr "顯示/隱藏「按需服用」"
 
 #: data/ui/shortcuts-dialog.blp:16
-#, fuzzy
-#| msgid "One-Time Entry"
 msgctxt "shortcut window"
 msgid "New One-Time Entry"
-msgstr "單次輸入"
+msgstr "新增單次輸入"
 
 #: data/ui/shortcuts-dialog.blp:21
-#, fuzzy
-#| msgid "New Treatment"
 msgctxt "shortcut window"
 msgid "Add New Treatment"
-msgstr "新處方箋"
+msgstr "新增處方箋"
 
 #: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
@@ -794,10 +764,8 @@ msgid "Search"
 msgstr "搜尋"
 
 #: data/ui/window.blp:39
-#, fuzzy
-#| msgid "Treatments"
 msgid "Sort Treatments"
-msgstr "處方箋"
+msgstr "排序處方箋"
 
 #: data/ui/window.blp:48
 msgid "Main Menu"
@@ -821,40 +789,31 @@ msgstr "刪除項目"
 
 #: data/ui/window.blp:300
 msgid "Name Ascending"
-msgstr ""
+msgstr "名稱遞增"
 
 #: data/ui/window.blp:306
 msgid "Remaining Stock (Lowest First)"
-msgstr ""
+msgstr "剩餘庫存（由低到高）"
 
 #: data/ui/window.blp:312
 msgid "Remaining Stock (Highest First)"
-msgstr ""
+msgstr "剩餘庫存（由高到低）"
 
 #: data/ui/window.blp:318
-#, fuzzy
-#| msgid "As Needed"
 msgid "As Needed Last"
-msgstr "按需服用"
+msgstr "「按需服用」置後"
 
 #: data/ui/window.blp:324
-#, fuzzy
-#| msgid "Ended on"
 msgid "Ended Last"
-msgstr "結束於"
+msgstr "已結束置後"
 
 #: data/ui/window.blp:330
-#, fuzzy
-#| msgid "As Needed"
 msgid "As Needed/Ended Last"
-msgstr "按需服用"
+msgstr "「按需服用」/已結束置後"
 
 #: data/ui/window.blp:343
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Show Shortcuts"
 msgid "Keyboard Shortcuts"
-msgstr "顯示捷徑"
+msgstr "鍵盤捷徑"
 
 #: data/ui/window.blp:348
 msgid "About Dosage"

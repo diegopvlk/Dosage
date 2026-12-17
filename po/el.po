@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-09-20 16:15+0300\n"
 "Last-Translator: Fountoukia (Hazel) Leventi <hazeltwink@gmail.com>\n"
 "Language-Team: Greek <https://hosted.weblate.org/projects/dosage/dosage/el/"
@@ -23,7 +23,7 @@ msgstr ""
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Δοσολογία"
@@ -188,7 +188,7 @@ msgstr "ημέρες διακοπής"
 msgid "As Needed"
 msgstr "Όποτε χρειαστεί"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Διάρκεια"
 
@@ -196,7 +196,7 @@ msgstr "Διάρκεια"
 msgid "Started on"
 msgstr "Άρχισε στις"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "Έναρξη"
 
@@ -204,7 +204,7 @@ msgstr "Έναρξη"
 msgid "Ended on"
 msgstr "Έληξε στις"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "Λήξη"
 
@@ -335,7 +335,7 @@ msgstr "Το «%s» θα διαγραφεί"
 msgid "Cancel"
 msgstr "Ακύρωση"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Διαγραφή"
 
@@ -354,12 +354,12 @@ msgstr ""
 "Αποδεχτείτε για να επιτραπεί η εκτέλεση στο παρασκήνιο και να λαμβάνετε "
 "ειδοποιήσεις"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "Προέκυψε ένα πρόβλημα"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Κλείσιμο"
 
@@ -372,7 +372,7 @@ msgstr "Αφαίρεση δόσης"
 msgid "Change Time"
 msgstr "Αλλαγή ώρας"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
 msgstr "Αλλαγή δόσης"
 
@@ -414,7 +414,7 @@ msgstr "Μέχρι τις"
 msgid "Next Dose"
 msgstr "Επόμενη δόση"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Υπενθύμιση"
 
@@ -423,60 +423,60 @@ msgstr "Υπενθύμιση"
 msgid "You have treatments low in stock"
 msgstr "Έχετε αγωγές με χαμηλό απόθεμα"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "Προβολή όλων"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "Προβολή λιγότερων"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "Δεν βρέθηκαν αποτελέσματα"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
 msgstr "Κενό ιστορικό"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
 msgstr "Καμία αγωγή"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "Τέλος για σήμερα"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Λήψη"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "Λήψη όλων"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Παράβλεψη"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "Παράβλεψη όλων"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "και %d άλλο"
 msgstr[1] "και %d άλλα"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "Εφάπαξ καταχώρηση"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Έξοδος"
 
@@ -606,79 +606,79 @@ msgstr "Επιλέξτε ημέρες"
 msgid "Choose Day"
 msgstr "Επιλέξτε ημέρα"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "Αλλαγή κύκλου"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "Ημέρες λήψης"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "Ημέρες διακοπής"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "Σημερινή ημέρα κύκλου…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "Αύξηση προτεραιότητας ειδοποιήσεων"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr ""
 "Εμφάνιση σε λειτουργία πλήρους οθόνης ή όταν η λειτουργία «Μην ενοχλείτε» "
 "είναι ενεργοποιημένη"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "Επαναλαμβανόμενες ειδοποιήσεις"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Επαναποστολή ειδοποιήσεων μέχρι να ληφθεί ή να παραβλεφθεί"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "Χρονικό διάστημα σε λεπτά"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Απόθεμα"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "Διαχειριστείτε το απόθεμα φαρμάκων σας"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
-msgstr "Τρέχων"
+msgstr "Τρέχον"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "Υπενθύμιση στα"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
 msgstr "Ποσότητα αναπλήρωσης"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Ορισμός ημερομηνιών έναρξης και λήξης"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "Επιλογή ημερομηνίας"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "Αυτόματη λήψη"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"

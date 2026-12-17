@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-01-22 13:22+0000\n"
 "Last-Translator: Àlex Bravo <alexbravobosch@gmail.com>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/dosage/dosage/ca/"
@@ -16,14 +16,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Weblate 5.16-dev\n"
 
 #. TRANSLATORS: App name, translate to your language and follow the capitalization
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Dosi"
@@ -77,7 +77,7 @@ msgstr ""
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:33
 msgid "Duration — Define the start and end dates"
-msgstr "Durada: Defineix les dates d'inici i de finalització"
+msgstr "Durada: defineix les dates d'inici i de finalització"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:44
 msgid "Dosage today window in light theme"
@@ -89,7 +89,7 @@ msgstr "Finestra de preferències de Dosi en tema clar"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:54
 msgid "Dosage edit treatment window in light theme"
-msgstr "Finestra de tractament d'edició de Dosi en tema clar"
+msgstr "Finestra d'edició de tractament de Dosi en tema clar"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:59
 msgid "Dosage today window in dark theme"
@@ -177,19 +177,19 @@ msgstr "Dia del mes"
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:109
 msgid "day(s) on"
-msgstr ""
+msgstr "dia/dies actiu(s)"
 
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:111
 msgid "day(s) off"
-msgstr ""
+msgstr "dia/dies inactiu(s)"
 
 #: src/utils/getTreatmentsExportFile.js:122 src/todayFactory.js:41
 #: src/treatmentsFactory.js:300 data/ui/med-dialog.blp:461
 msgid "As Needed"
 msgstr "Segons necessitat"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Durada"
 
@@ -197,7 +197,7 @@ msgstr "Durada"
 msgid "Started on"
 msgstr "Començat el"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "Inici"
 
@@ -205,7 +205,7 @@ msgstr "Inici"
 msgid "Ended on"
 msgstr "Acabat el"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "Final"
 
@@ -244,20 +244,20 @@ msgstr "Historial"
 
 #: src/editHistDialog.js:60 src/editHistDialog.js:89 src/editHistDialog.js:110
 msgid "Confirmed At"
-msgstr "Confirmat a les"
+msgstr "Confirmada a les"
 
 #: src/editHistDialog.js:64 src/editHistDialog.js:114
 msgid "Skipped At"
-msgstr ""
+msgstr "Saltada a les"
 
 #: src/historyFactory.js:47
 msgid "Select to be Removed"
-msgstr ""
+msgstr "Selecciona per eliminar"
 
 #. TRANSLATORS: "Your Name <your@email.com>"
 #: src/main.js:66
 msgid "translator-credits"
-msgstr ""
+msgstr "Àlex Bravo"
 
 #: src/main.js:69
 msgid "Thanks to These Projects!"
@@ -336,7 +336,7 @@ msgstr "%s s'eliminarà"
 msgid "Cancel"
 msgstr "Cancel·la"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Elimina"
 
@@ -353,12 +353,12 @@ msgstr "Comprimit(s)"
 msgid "Accept to allow running in the background and receive notifications"
 msgstr "Accepta per permetre l'execució en segon pla i rebre notificacions"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "S'ha produït un problema"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Tanca"
 
@@ -371,7 +371,7 @@ msgstr "Eliminar la dosi"
 msgid "Change Time"
 msgstr "Canviar l'hora"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
 msgstr "Canviar la dosi"
 
@@ -397,7 +397,7 @@ msgstr "Opcions"
 #, javascript-format
 msgid "%d Remaining"
 msgid_plural "%d Remaining"
-msgstr[0] "%d restants"
+msgstr[0] "%d restant"
 msgstr[1] "%d restants"
 
 #. TRANSLATORS: label for when duration is enabled
@@ -413,7 +413,7 @@ msgstr "Fins al"
 msgid "Next Dose"
 msgstr "Propera dosi"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Recordatori"
 
@@ -422,60 +422,60 @@ msgstr "Recordatori"
 msgid "You have treatments low in stock"
 msgstr "Tens tractaments amb estoc baix"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "Mostra'ls tots"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "Mostra'n menys"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "Cap resultat"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
 msgstr "Cap historial"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
 msgstr "Cap tractament"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "Fet per avui"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Confirma"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "Confirma-les totes"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Salta"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "Salta-les totes"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "i %d més"
 msgstr[1] "i %d més"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "Entrada única"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Sortir"
 
@@ -605,77 +605,77 @@ msgstr "Escollir els dies"
 msgid "Choose Day"
 msgstr "Escollir el dia"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "Canviar el cicle"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "Dies actius"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "Dies inactius"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "Dia del cicle avui…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "Augmenta la prioritat de notificació"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr "Mostra en mode de pantalla completa o amb \"No molestar\" activat"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "Notificacions recurrents"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Torna a notificar-ho fins que es confirmi o s'ometi"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "Interval en minuts"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Inventari"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "Gestiona el teu estoc"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
 msgstr "Actual"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "Recorda'm en arribar a"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
-msgstr "Quantitat"
+msgstr "Quantitat de recàrrega"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Estableix dates d'inici i finalització"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "Escollir una data"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "Marcar com a confirmada"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -742,7 +742,7 @@ msgstr "Dreceres"
 #: data/ui/shortcuts-dialog.blp:11
 msgctxt "shortcut window"
 msgid "Show/Hide 'As Needed'"
-msgstr "Mostra o amaga \"Segons sigui necessari\""
+msgstr "Mostra o amaga \"Segons necessitat\""
 
 #: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
@@ -766,7 +766,7 @@ msgstr "Sortir"
 
 #: data/ui/window.blp:23
 msgid "Show/Hide 'As Needed'"
-msgstr "Mostra o amaga \"Segons sigui necessari\""
+msgstr "Mostra o amaga \"Segons necessitat\""
 
 #: data/ui/window.blp:31
 msgid "Search"

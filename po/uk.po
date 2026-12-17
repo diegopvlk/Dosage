@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-10-13 12:39+0000\n"
 "Last-Translator: Димко <Dymkovych@proton.me>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/dosage/dosage/"
@@ -24,7 +24,7 @@ msgstr ""
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Дозування"
@@ -89,7 +89,7 @@ msgstr "Вікно налаштувань у світлій темі"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:54
 msgid "Dosage edit treatment window in light theme"
-msgstr "Діалогове вікно Новий курс лікування у світлій темі"
+msgstr "Діалогове вікно редагування курсу лікування у світлій темі"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:59
 msgid "Dosage today window in dark theme"
@@ -187,9 +187,9 @@ msgstr "день/дні перерви"
 #: src/utils/getTreatmentsExportFile.js:122 src/todayFactory.js:41
 #: src/treatmentsFactory.js:300 data/ui/med-dialog.blp:461
 msgid "As Needed"
-msgstr "Коли Треба"
+msgstr "Коли треба"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Тривалість"
 
@@ -197,7 +197,7 @@ msgstr "Тривалість"
 msgid "Started on"
 msgstr "Почато"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "Початок"
 
@@ -205,7 +205,7 @@ msgstr "Початок"
 msgid "Ended on"
 msgstr "Закінчився на"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "Кінець"
 
@@ -252,7 +252,7 @@ msgstr "Пропущено о"
 
 #: src/historyFactory.js:47
 msgid "Select to be Removed"
-msgstr "Виберіть Для Видалення"
+msgstr "Виберіть для видалення"
 
 #. TRANSLATORS: "Your Name <your@email.com>"
 #: src/main.js:66
@@ -267,7 +267,7 @@ msgstr "Спасибі цим проєктам!"
 
 #: src/medDialog.js:99
 msgid "Edit Treatment"
-msgstr "Редагувати Курс лікування"
+msgstr "Редагувати курс лікування"
 
 #: src/medDialog.js:100 data/ui/edit-hist-dialog.blp:30
 #: data/ui/preferences.blp:112 data/ui/preferences.blp:132
@@ -281,7 +281,7 @@ msgstr "Копія"
 
 #: src/medDialog.js:217
 msgid "Add Dose"
-msgstr "Додати Дозу"
+msgstr "Додати дозу"
 
 #: src/medDialog.js:419
 msgid "Choose"
@@ -293,7 +293,7 @@ msgstr "День"
 
 #: src/medDialog.js:456 data/ui/med-dialog.blp:458
 msgid "Specific Days"
-msgstr "День тижня"
+msgstr "Конкретні дні"
 
 #: src/medDialog.js:463 src/treatmentsFactory.js:297 data/ui/med-dialog.blp:460
 msgid "Cycle"
@@ -317,11 +317,11 @@ msgstr "Виберіть хоча б один день"
 
 #: src/medDialog.js:527 src/oneTimeDialog.js:187
 msgid "Name Already on Treatment List"
-msgstr "Ім'я вже в Списку лікування"
+msgstr "Ім'я вже в списку лікування"
 
 #: src/medDialog.js:542
 msgid "Duplicated Time"
-msgstr "Однакові Часи У Прийомів Доз"
+msgstr "Однакові часи у прийомів доз"
 
 #: src/medDialog.js:583
 msgid "Are You Sure?"
@@ -338,7 +338,7 @@ msgstr "%s буде видалено"
 msgid "Cancel"
 msgstr "Скасувати"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Видалити"
 
@@ -355,27 +355,27 @@ msgstr "Пігулка(и)"
 msgid "Accept to allow running in the background and receive notifications"
 msgstr "Дозвольте працювати у фоновому режимі і відправляти сповіщення"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "Виникла проблема"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Закрити"
 
 #: src/timeDoseRow.js:34
 msgid "Remove Dose"
-msgstr "Зняти Дозу"
+msgstr "Зняти дозу"
 
 #: src/timeDoseRow.js:40 data/ui/edit-hist-dialog.blp:90
 #: data/ui/one-time-dialog.blp:210
 msgid "Change Time"
 msgstr "Змінити час"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
-msgstr "Змінити Дозу"
+msgstr "Змінити дозу"
 
 #: src/treatmentsFactory.js:98 src/treatmentsFactory.js:128
 #: data/ui/refill-dialog.blp:7
@@ -399,9 +399,9 @@ msgstr "Опції"
 #, javascript-format
 msgid "%d Remaining"
 msgid_plural "%d Remaining"
-msgstr[0] "Залишилася %d"
-msgstr[1] "Залишилася %d"
-msgstr[2] "Залишилася %d"
+msgstr[0] "Залишилося %d"
+msgstr[1] "Залишилося %d"
+msgstr[2] "Залишилося %d"
 
 #. TRANSLATORS: label for when duration is enabled
 #: src/treatmentsFactory.js:256
@@ -414,9 +414,9 @@ msgstr "До"
 
 #: src/treatmentsFactory.js:285 src/treatmentsFactory.js:288
 msgid "Next Dose"
-msgstr "Наступна Дозу"
+msgstr "Наступна доза"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Нагадування"
 
@@ -425,49 +425,49 @@ msgstr "Нагадування"
 msgid "You have treatments low in stock"
 msgstr "У вас залишилося мало ліків у запасі"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "Розгорнути"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "Згорнути"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "Результатів не знайдено"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
 msgstr "Немає історії"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
 msgstr "Немає курсів лікування"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "Ви прийняли усі ліки на сьогодні"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Підтвердити"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "Підтвердити все"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Пропустити"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "Пропустити все"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
@@ -475,11 +475,11 @@ msgstr[0] "і ще %d"
 msgstr[1] "і ще %d"
 msgstr[2] "і ще %d"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "Одноразовий прийом"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Вийти"
 
@@ -489,7 +489,7 @@ msgstr "Змінити запис"
 
 #: data/ui/med-dialog.blp:7
 msgid "New Treatment"
-msgstr "Новий Курс лікування"
+msgstr "Новий курс лікування"
 
 #: data/ui/med-dialog.blp:31 data/ui/window.blp:283
 msgid "Add"
@@ -609,78 +609,78 @@ msgstr "Вибрати дні"
 msgid "Choose Day"
 msgstr "Вибрати день"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "Змінити цикл"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "Активні дні"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "Неактивні дні"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "Сьогодні день циклу…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "Підвищити пріоритет сповіщень"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr ""
-"Відображати сповіщення в повноекранному режимі та з увімкненим Не турбувати"
+"Відображати сповіщення в повноекранному режимі та з увімкненим не турбувати"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "Повторювані сповіщення"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Повторно сповіщати, доки не буде підтверджено або пропущено"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "Інтервал у хвилинах"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Облік запасів"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "Керуйте запасом ліків"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
 msgstr "Поточний запас"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "Нагадати, коли запас зменшиться до"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
 msgstr "Кількість поповнення"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Обрати початкову та кінцеву дати"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "Вибрати дату"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "Позначити як підтверджене"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -771,7 +771,7 @@ msgstr "Вийти"
 
 #: data/ui/window.blp:23
 msgid "Show/Hide 'As Needed'"
-msgstr "Показати/сховати \"Коли Треба\""
+msgstr "Показати/сховати «Коли треба»"
 
 #: data/ui/window.blp:31
 msgid "Search"
@@ -815,7 +815,7 @@ msgstr "Залишок запасу (від більшого)"
 
 #: data/ui/window.blp:318
 msgid "As Needed Last"
-msgstr "Коли Треба в кінці"
+msgstr "Коли треба в кінці"
 
 #: data/ui/window.blp:324
 msgid "Ended Last"
@@ -823,7 +823,7 @@ msgstr "Закінчені в кінці"
 
 #: data/ui/window.blp:330
 msgid "As Needed/Ended Last"
-msgstr "Коли Треба / Закінчені в кінці"
+msgstr "Коли треба / закінчені в кінці"
 
 #: data/ui/window.blp:343
 msgid "Keyboard Shortcuts"
@@ -834,13 +834,13 @@ msgid "About Dosage"
 msgstr "Про Дозування"
 
 #~ msgid "Empty Treatments"
-#~ msgstr "Порожні Курси Лікування"
+#~ msgstr "Порожні курси лікування"
 
 #~ msgid "Empty History"
-#~ msgstr "Історія Порожня"
+#~ msgstr "Історія порожня"
 
 #~ msgid "No Treatments Added"
-#~ msgstr "Лікування Не Додано"
+#~ msgstr "Лікування не додано"
 
 #~ msgctxt "shortcut window"
 #~ msgid "General"
@@ -854,10 +854,10 @@ msgstr "Про Дозування"
 #~ msgstr "Після прийому їжі"
 
 #~ msgid "Refill Stock"
-#~ msgstr "Поповнити Запас"
+#~ msgstr "Поповнити запас"
 
 #~ msgid "Low Stock"
-#~ msgstr "Низький Запас"
+#~ msgstr "Низький запас"
 
 #~ msgid "Form"
 #~ msgstr "Форма"

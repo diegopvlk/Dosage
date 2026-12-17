@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-01-11 16:48+0000\n"
 "Last-Translator: Jiri Grönroos <jiri.gronroos@iki.fi>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/dosage/dosage/fi/"
@@ -16,14 +16,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Weblate 5.15.1\n"
 
 #. TRANSLATORS: App name, translate to your language and follow the capitalization
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Annostus"
@@ -39,8 +39,8 @@ msgid ""
 "duration control"
 msgstr ""
 "Seuraa vaivatta hoitoja tällä sovelluksella: ilmoitukset, historia, useat "
-"annostukset, joustavat toistot, mukautus, varastonhallinta ja vaikutuksen "
-"valvonta"
+"annostukset, joustavat toistot, mukautus, varastonhallinta ja keston "
+"hallinta"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:25
 msgid "Features:"
@@ -81,11 +81,11 @@ msgstr "Kesto — Määritä aloitus- ja lopetuspäivät"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:44
 msgid "Dosage today window in light theme"
-msgstr "Sovelluksen Tänään-ikkuna vaalealla teemalla"
+msgstr "Sovelluksen tänään-ikkuna vaalealla teemalla"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:49
 msgid "Dosage preferences window in light theme"
-msgstr "Sovelluksen Asetukset-ikkuna vaalealla teemalla"
+msgstr "Sovelluksen asetukset-ikkuna vaalealla teemalla"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:54
 msgid "Dosage edit treatment window in light theme"
@@ -93,7 +93,7 @@ msgstr "Hoidon muokkausikkuna vaalealla teemalla"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:59
 msgid "Dosage today window in dark theme"
-msgstr "Sovelluksen Tänään-ikkuna tummalla teemalla"
+msgstr "Sovelluksen tänään-ikkuna tummalla teemalla"
 
 #. TRANSLATORS: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.diegopvlk.Dosage.desktop.in:10
@@ -177,19 +177,19 @@ msgstr "Kuukauden päivä"
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:109
 msgid "day(s) on"
-msgstr ""
+msgstr "päivä(ä) käytössä"
 
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:111
 msgid "day(s) off"
-msgstr ""
+msgstr "päivä(ä) tauolla"
 
 #: src/utils/getTreatmentsExportFile.js:122 src/todayFactory.js:41
 #: src/treatmentsFactory.js:300 data/ui/med-dialog.blp:461
 msgid "As Needed"
 msgstr "Tarvittaessa"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Kesto"
 
@@ -197,21 +197,17 @@ msgstr "Kesto"
 msgid "Started on"
 msgstr "Alkoi"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
-#, fuzzy
-#| msgid "Starts On"
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
-msgstr "Alkaa"
+msgstr "Aloitus"
 
 #: src/utils/getTreatmentsExportFile.js:138 src/treatmentsFactory.js:258
 msgid "Ended on"
 msgstr "Päättynyt"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
-#, fuzzy
-#| msgid "Ends On"
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
-msgstr "Loppuu"
+msgstr "Lopetus"
 
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:44
 #: data/ui/window.blp:234
@@ -219,11 +215,8 @@ msgid "Treatments"
 msgstr "Hoidot"
 
 #: src/utils/getTreatmentsExportFile.js:184
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "General"
 msgid "Generated on"
-msgstr "Yleiset"
+msgstr "Luotu"
 
 #: src/utils/getTreatmentsExportFile.js:187
 msgid "Ongoing"
@@ -243,7 +236,7 @@ msgstr "Viikonloppuisin"
 
 #: src/utils/locale.js:35
 msgid "Weekdays"
-msgstr "Viikonpäivät"
+msgstr "Arkipäivät"
 
 #: src/utils/saveFiles.js:22 data/ui/window.blp:156
 msgid "History"
@@ -345,7 +338,7 @@ msgstr "%s tullaan poistamaan"
 msgid "Cancel"
 msgstr "Peru"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Poista"
 
@@ -363,12 +356,12 @@ msgid "Accept to allow running in the background and receive notifications"
 msgstr ""
 "Hyväksy, jotta suoritus taustalla ja ilmoitusten vastaanottaminen sallitaan"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "Ongelma on ilmennyt"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Sulje"
 
@@ -381,7 +374,7 @@ msgstr "Poista annos"
 msgid "Change Time"
 msgstr "Muuta aikaa"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
 msgstr "Muuta annosta"
 
@@ -423,7 +416,7 @@ msgstr "Asti"
 msgid "Next Dose"
 msgstr "Seuraava annos"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Muistutus"
 
@@ -432,60 +425,60 @@ msgstr "Muistutus"
 msgid "You have treatments low in stock"
 msgstr "Hoitoannokset ovat käymässä vähiin"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "Näytä kaikki"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "Näytä vähemmän"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "Tuloksia ei löytynyt"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
 msgstr "Ei historiaa"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
 msgstr "Ei hoitoja"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "Kaikki kunnossa tämän päivän osalta"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Vahvista"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "Vahvista kaikki"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Ohita"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "Ohita kaikki"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "ja vielä %d"
 msgstr[1] "ja vielä %d"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "Kertakirjaus"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Lopeta"
 
@@ -615,79 +608,79 @@ msgstr "Valitse päivät"
 msgid "Choose Day"
 msgstr "Valitse päivä"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "Vaihda sykli"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "Aktiiviset päivät"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "Passiiviset päivät"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "Tänään syklin päivä…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "Korota ilmoituksen tärkeysastetta"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr ""
 "Näyttää ilmoituksen koko näytön tilassa tai vaikka \"Älä häiritse\" olisi "
 "käytössä"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "Toistuvat ilmoitukset"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Muistuta uudelleen, kunnes on saatu vahvistus tai ohitus"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "Väli minuuteissa"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Inventaario"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "Hallitse varastoa"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
 msgstr "Nykyinen"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "Muistuta kun jäljellä"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
 msgstr "Täyttömäärä"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Aseta alku- ja loppupäivät"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "Valitse päivämäärä"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "Merkitse vahvistetuksi"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -725,7 +718,7 @@ msgstr "Vähäisen varaston ilmoitus"
 
 #: data/ui/preferences.blp:41
 msgid "Send reminders when treatments are low in stock"
-msgstr "Lähetä muistutuksia, kun hoidot ovat alhaiset varastossa"
+msgstr "Lähetä muistutuksia, kun hoitojen varasto on vähissä"
 
 #: data/ui/preferences.blp:52
 msgid "Notification Sound"
@@ -802,7 +795,7 @@ msgstr "Tänään"
 
 #: data/ui/window.blp:117 data/ui/window.blp:210
 msgid "Unselect"
-msgstr "Älä valitse"
+msgstr "Poista valinta"
 
 #: data/ui/window.blp:220
 msgid "Remove Entries"
@@ -822,19 +815,15 @@ msgstr "Määrä jäljellä (eniten ensin)"
 
 #: data/ui/window.blp:318
 msgid "As Needed Last"
-msgstr "Viimeksi tarvittu"
+msgstr "Tarvittaessa viimeisenä"
 
 #: data/ui/window.blp:324
-#, fuzzy
-#| msgid "Ended on"
 msgid "Ended Last"
-msgstr "Päättynyt"
+msgstr "Päättyneet viimeisenä"
 
 #: data/ui/window.blp:330
-#, fuzzy
-#| msgid "As Needed"
 msgid "As Needed/Ended Last"
-msgstr "Tarvittaessa"
+msgstr "Tarvittaessa/päättyneet viimeisenä"
 
 #: data/ui/window.blp:343
 msgid "Keyboard Shortcuts"
@@ -842,7 +831,7 @@ msgstr "Pikanäppäimet"
 
 #: data/ui/window.blp:348
 msgid "About Dosage"
-msgstr "Tietoja - Dosage"
+msgstr "Tietoja – Annostus"
 
 #~ msgid "Empty Treatments"
 #~ msgstr "Tyhjät hoidot"
@@ -851,7 +840,7 @@ msgstr "Tietoja - Dosage"
 #~ msgstr "Historia on tyhjä"
 
 #~ msgid "No Treatments Added"
-#~ msgstr "Hoitoja Ei Ole Vielä Lisätty"
+#~ msgstr "Hoitoja ei ole vielä lisätty"
 
 #~ msgctxt "shortcut window"
 #~ msgid "General"
@@ -865,7 +854,7 @@ msgstr "Tietoja - Dosage"
 #~ msgstr "Aterian jälkeen"
 
 #~ msgid "Refill Stock"
-#~ msgstr "Täytä Varasto"
+#~ msgstr "Täytä varasto"
 
 #~ msgid "Low Stock"
 #~ msgstr "Loppumaisillaan"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2025-07-28 02:00+0000\n"
 "Last-Translator: Robert Rossington <weblate.backshift719@passmail.net>\n"
 "Language-Team: Slovak <https://hosted.weblate.org/projects/dosage/dosage/sk/"
@@ -16,14 +16,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Weblate 5.13-dev\n"
 
 #. TRANSLATORS: App name, translate to your language and follow the capitalization
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Dávkovanie"
@@ -38,7 +38,7 @@ msgid ""
 "multiple doses, flexible frequency, customization, stock monitoring, and "
 "duration control"
 msgstr ""
-"Ľahko spravujte a sledujte liečbu s aplikáciou Dosage: upozornenia, "
+"Ľahko spravujte a sledujte liečbu s aplikáciou Dávkovanie: upozornenia, "
 "história, viacero dávok, flexibilná frekvencia, prispôsobenie, sledovanie "
 "zásob a kontrola trvania"
 
@@ -82,749 +82,751 @@ msgstr "Trvanie — Určite začiatok a koniec"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:44
 msgid "Dosage today window in light theme"
-msgstr ""
+msgstr "Okno dnes aplikácie Dávkovanie vo svetlej téme"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:49
 msgid "Dosage preferences window in light theme"
-msgstr ""
+msgstr "Okno nastavení aplikácie Dávkovanie vo svetlej téme"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:54
 msgid "Dosage edit treatment window in light theme"
-msgstr ""
+msgstr "Okno úpravy liečby aplikácie Dávkovanie vo svetlej téme"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:59
 msgid "Dosage today window in dark theme"
-msgstr ""
+msgstr "Okno dnes aplikácie Dávkovanie v tmavej téme"
 
 #. TRANSLATORS: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.diegopvlk.Dosage.desktop.in:10
 msgid "Medication;Tracker;Reminder;Today;Treatments;Pill;Drug;Remedy;"
-msgstr ""
+msgstr "Lieky;Sledovanie;Pripomienka;Dnes;Liečba;Tabletka;Liek;Liečivo;"
 
 #: src/utils/getHistoryExportFile.js:10 src/utils/getHistoryExportFile.js:81
 #: data/ui/one-time-dialog.blp:232
 msgid "Date"
-msgstr ""
+msgstr "Dátum"
 
 #: src/utils/getHistoryExportFile.js:10 src/utils/getHistoryExportFile.js:81
 #: data/ui/one-time-dialog.blp:199
 msgid "Time"
-msgstr ""
+msgstr "Čas"
 
 #: src/utils/getHistoryExportFile.js:10 src/utils/getHistoryExportFile.js:81
 #: data/ui/med-dialog.blp:61 data/ui/one-time-dialog.blp:49
 msgid "Name"
-msgstr ""
+msgstr "Názov"
 
 #: src/utils/getHistoryExportFile.js:10 src/utils/getHistoryExportFile.js:81
 #: data/ui/one-time-dialog.blp:183
 msgid "Dose"
-msgstr ""
+msgstr "Dávka"
 
 #: src/utils/getHistoryExportFile.js:10 src/utils/getHistoryExportFile.js:81
 msgid "Status"
-msgstr ""
+msgstr "Stav"
 
 #: src/utils/getHistoryExportFile.js:10 src/utils/getHistoryExportFile.js:81
 msgid "Time Confirmed"
-msgstr ""
+msgstr "Čas potvrdenia"
 
 #: src/utils/getHistoryExportFile.js:38 src/utils/getHistoryExportFile.js:117
 #: src/editHistDialog.js:68 src/historyFactory.js:186
 msgid "Missed"
-msgstr ""
+msgstr "Zmeškané"
 
 #: src/utils/getHistoryExportFile.js:41 src/utils/getHistoryExportFile.js:121
 #: src/historyFactory.js:183 data/ui/edit-hist-dialog.blp:111
 msgid "Skipped"
-msgstr ""
+msgstr "Vynechané"
 
 #: src/utils/getHistoryExportFile.js:44 src/utils/getHistoryExportFile.js:55
 #: src/utils/getHistoryExportFile.js:125 src/utils/getHistoryExportFile.js:138
 #: src/editHistDialog.js:73 src/historyFactory.js:190
 #: data/ui/edit-hist-dialog.blp:116
 msgid "Confirmed"
-msgstr ""
+msgstr "Potvrdené"
 
 #: src/utils/getHistoryExportFile.js:52 src/utils/getHistoryExportFile.js:134
 #: src/editHistDialog.js:56 src/historyFactory.js:178
 msgid "Auto-Confirmed"
-msgstr ""
+msgstr "Automaticky potvrdené"
 
 #: src/utils/getHistoryExportFile.js:55 src/utils/getHistoryExportFile.js:138
 #: src/editHistDialog.js:74
 msgid "Time Unknown"
-msgstr ""
+msgstr "Neznámy čas"
 
 #. TRANSLATORS: Context: 1 Pill at 19:00
 #: src/utils/getTreatmentsExportFile.js:69
 msgid "at"
-msgstr ""
+msgstr "o"
 
 #: src/utils/getTreatmentsExportFile.js:89 data/ui/med-dialog.blp:443
 msgid "Notes"
-msgstr ""
+msgstr "Poznámky"
 
 #: src/utils/getTreatmentsExportFile.js:96 src/utils/locale.js:37
 #: src/treatmentsFactory.js:270
 msgid "Daily"
-msgstr ""
+msgstr "Denne"
 
 #: src/utils/getTreatmentsExportFile.js:102 src/medDialog.js:428
 #: data/ui/med-dialog.blp:459
 msgid "Day of Month"
-msgstr ""
+msgstr "Deň v mesiaci"
 
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:109
 msgid "day(s) on"
-msgstr ""
+msgstr "deň/dni užívania"
 
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:111
 msgid "day(s) off"
-msgstr ""
+msgstr "deň/dni prestávky"
 
 #: src/utils/getTreatmentsExportFile.js:122 src/todayFactory.js:41
 #: src/treatmentsFactory.js:300 data/ui/med-dialog.blp:461
 msgid "As Needed"
-msgstr ""
+msgstr "Podľa potreby"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
-msgstr ""
+msgstr "Trvanie"
 
 #: src/utils/getTreatmentsExportFile.js:135
 msgid "Started on"
-msgstr ""
+msgstr "Začalo"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
-msgstr ""
+msgstr "Začiatok"
 
 #: src/utils/getTreatmentsExportFile.js:138 src/treatmentsFactory.js:258
 msgid "Ended on"
-msgstr ""
+msgstr "Skončilo"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
-msgstr ""
+msgstr "Koniec"
 
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:44
 #: data/ui/window.blp:234
 msgid "Treatments"
-msgstr ""
+msgstr "Liečby"
 
 #: src/utils/getTreatmentsExportFile.js:184
 msgid "Generated on"
-msgstr ""
+msgstr "Vygenerované"
 
 #: src/utils/getTreatmentsExportFile.js:187
 msgid "Ongoing"
-msgstr ""
+msgstr "Prebiehajúce"
 
 #: src/utils/getTreatmentsExportFile.js:188
 msgid "Non-scheduled"
-msgstr ""
+msgstr "Neplánované"
 
 #: src/utils/getTreatmentsExportFile.js:189
 msgid "Finished"
-msgstr ""
+msgstr "Ukončené"
 
 #: src/utils/locale.js:33
 msgid "Weekends"
-msgstr ""
+msgstr "Víkendy"
 
 #: src/utils/locale.js:35
 msgid "Weekdays"
-msgstr ""
+msgstr "Pracovné dni"
 
 #: src/utils/saveFiles.js:22 data/ui/window.blp:156
 msgid "History"
-msgstr ""
+msgstr "História"
 
 #: src/editHistDialog.js:60 src/editHistDialog.js:89 src/editHistDialog.js:110
 msgid "Confirmed At"
-msgstr ""
+msgstr "Potvrdené o"
 
 #: src/editHistDialog.js:64 src/editHistDialog.js:114
 msgid "Skipped At"
-msgstr ""
+msgstr "Vynechané o"
 
 #: src/historyFactory.js:47
 msgid "Select to be Removed"
-msgstr ""
+msgstr "Vybrať na odstránenie"
 
 #. TRANSLATORS: "Your Name <your@email.com>"
 #: src/main.js:66
 msgid "translator-credits"
-msgstr ""
+msgstr "translator-credits"
 
 #: src/main.js:69
 msgid "Thanks to These Projects!"
-msgstr ""
+msgstr "Vďaka týmto projektom!"
 
 #: src/medDialog.js:99
 msgid "Edit Treatment"
-msgstr ""
+msgstr "Upraviť liečbu"
 
 #: src/medDialog.js:100 data/ui/edit-hist-dialog.blp:30
 #: data/ui/preferences.blp:112 data/ui/preferences.blp:132
 #: data/ui/refill-dialog.blp:67
 msgid "Save"
-msgstr ""
+msgstr "Uložiť"
 
 #: src/medDialog.js:114
 msgid "Copy"
-msgstr ""
+msgstr "Kopírovať"
 
 #: src/medDialog.js:217
 msgid "Add Dose"
-msgstr ""
+msgstr "Pridať dávku"
 
 #: src/medDialog.js:419
 msgid "Choose"
-msgstr ""
+msgstr "Vybrať"
 
 #: src/medDialog.js:429 src/treatmentsFactory.js:276
 msgid "Day"
-msgstr ""
+msgstr "Deň"
 
 #: src/medDialog.js:456 data/ui/med-dialog.blp:458
 msgid "Specific Days"
-msgstr ""
+msgstr "Konkrétne dni"
 
 #: src/medDialog.js:463 src/treatmentsFactory.js:297 data/ui/med-dialog.blp:460
 msgid "Cycle"
-msgstr ""
+msgstr "Cyklus"
 
 #: src/medDialog.js:467 data/ui/med-dialog.blp:452
 msgid "Frequency"
-msgstr ""
+msgstr "Frekvencia"
 
 #: src/medDialog.js:500
 msgid "Empty Name"
-msgstr ""
+msgstr "Prázdny názov"
 
 #: src/medDialog.js:506
 msgid "Empty Unit"
-msgstr ""
+msgstr "Prázdna jednotka"
 
 #: src/medDialog.js:513
 msgid "Choose at Least One Day"
-msgstr ""
+msgstr "Vyberte aspoň jeden deň"
 
 #: src/medDialog.js:527 src/oneTimeDialog.js:187
 msgid "Name Already on Treatment List"
-msgstr ""
+msgstr "Názov už je v zozname liečieb"
 
 #: src/medDialog.js:542
 msgid "Duplicated Time"
-msgstr ""
+msgstr "Duplicitný čas"
 
 #: src/medDialog.js:583
 msgid "Are You Sure?"
-msgstr ""
+msgstr "Ste si istý?"
 
 #. TRANSLATORS: %s is a placeholder for the name of the treatment
 #: src/medDialog.js:585
 #, javascript-format
 msgid "%s will be deleted"
-msgstr ""
+msgstr "%s bude odstránené"
 
 #: src/medDialog.js:588 data/ui/edit-hist-dialog.blp:18
 #: data/ui/med-dialog.blp:19
 msgid "Cancel"
-msgstr ""
+msgstr "Zrušiť"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
-msgstr ""
+msgstr "Odstrániť"
 
 #: src/oneTimeDialog.js:110
 msgid "New"
-msgstr ""
+msgstr "Nový"
 
 #: src/oneTimeDialog.js:121 data/ui/med-dialog.blp:189
 #: data/ui/one-time-dialog.blp:178
 msgid "Pill(s)"
-msgstr ""
+msgstr "Tabletka/y"
 
 #: src/prefsDialog.js:63
 msgid "Accept to allow running in the background and receive notifications"
-msgstr ""
+msgstr "Potvrďte na povolenie behu na pozadí a prijímanie upozornení"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
-msgstr ""
+msgstr "Vyskytol sa problém"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
-msgstr ""
+msgstr "Zavrieť"
 
 #: src/timeDoseRow.js:34
 msgid "Remove Dose"
-msgstr ""
+msgstr "Odstrániť dávku"
 
 #: src/timeDoseRow.js:40 data/ui/edit-hist-dialog.blp:90
 #: data/ui/one-time-dialog.blp:210
 msgid "Change Time"
-msgstr ""
+msgstr "Zmeniť čas"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
-msgstr ""
+msgstr "Zmeniť dávku"
 
 #: src/treatmentsFactory.js:98 src/treatmentsFactory.js:128
 #: data/ui/refill-dialog.blp:7
 msgid "Refill"
-msgstr ""
+msgstr "Doplniť"
 
 #: src/treatmentsFactory.js:127
 msgid "Edit"
-msgstr ""
+msgstr "Upraviť"
 
 #: src/treatmentsFactory.js:129
 msgid "Duplicate"
-msgstr ""
+msgstr "Duplikovať"
 
 #: src/treatmentsFactory.js:148
 msgid "Options"
-msgstr ""
+msgstr "Možnosti"
 
 #. TRANSLATORS: %d is a placeholder for the number of remaining inventory stock
 #: src/treatmentsFactory.js:246
 #, javascript-format
 msgid "%d Remaining"
 msgid_plural "%d Remaining"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%d zostáva"
+msgstr[1] "%d zostávajú"
+msgstr[2] "%d zostáva"
 
 #. TRANSLATORS: label for when duration is enabled
 #: src/treatmentsFactory.js:256
 msgid "Starts on"
-msgstr ""
+msgstr "Začína"
 
 #: src/treatmentsFactory.js:257
 msgid "Until"
-msgstr ""
+msgstr "Do"
 
 #: src/treatmentsFactory.js:285 src/treatmentsFactory.js:288
 msgid "Next Dose"
-msgstr ""
+msgstr "Ďalšia dávka"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
-msgstr ""
+msgstr "Pripomienka"
 
 #. TRANSLATORS: Notification text for when the inventory is low
 #: src/window.js:176
 msgid "You have treatments low in stock"
-msgstr ""
+msgstr "Niektoré liečby majú nízku zásobu"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
-msgstr ""
+msgstr "Zobraziť všetko"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
-msgstr ""
+msgstr "Zobraziť menej"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
-msgstr ""
+msgstr "Nenašli sa žiadne výsledky"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
-msgstr ""
+msgstr "Žiadna história"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
-msgstr ""
+msgstr "Žiadne liečby"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
-msgstr ""
+msgstr "Na dnes je všetko hotové"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
-msgstr ""
+msgstr "Potvrdiť"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
-msgstr ""
+msgstr "Potvrdiť všetko"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
-msgstr ""
+msgstr "Vynechať"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
-msgstr ""
+msgstr "Vynechať všetko"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "a ešte %d"
+msgstr[1] "a ešte %d"
+msgstr[2] "a ešte %d"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
-msgstr ""
+msgstr "Jednorazový záznam"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
-msgstr ""
+msgstr "Ukončiť"
 
 #: data/ui/edit-hist-dialog.blp:7
 msgid "Edit Entry"
-msgstr ""
+msgstr "Upraviť záznam"
 
 #: data/ui/med-dialog.blp:7
 msgid "New Treatment"
-msgstr ""
+msgstr "Nová liečba"
 
 #: data/ui/med-dialog.blp:31 data/ui/window.blp:283
 msgid "Add"
-msgstr ""
+msgstr "Pridať"
 
 #: data/ui/med-dialog.blp:69 data/ui/one-time-dialog.blp:58
 msgid "Color"
-msgstr ""
+msgstr "Farba"
 
 #. TRANSLATORS: Tooltip for the colors (from Default until Purple)
 #: data/ui/med-dialog.blp:94 data/ui/one-time-dialog.blp:83
 msgid "Default"
-msgstr ""
+msgstr "Predvolená"
 
 #: data/ui/med-dialog.blp:106 data/ui/one-time-dialog.blp:95
 msgid "Red"
-msgstr ""
+msgstr "Červená"
 
 #: data/ui/med-dialog.blp:118 data/ui/one-time-dialog.blp:107
 msgid "Orange"
-msgstr ""
+msgstr "Oranžová"
 
 #: data/ui/med-dialog.blp:130 data/ui/one-time-dialog.blp:119
 msgid "Yellow"
-msgstr ""
+msgstr "Žltá"
 
 #: data/ui/med-dialog.blp:142 data/ui/one-time-dialog.blp:131
 msgid "Green"
-msgstr ""
+msgstr "Zelená"
 
 #: data/ui/med-dialog.blp:154 data/ui/one-time-dialog.blp:143
 msgid "Cyan"
-msgstr ""
+msgstr "Azúrová"
 
 #: data/ui/med-dialog.blp:166 data/ui/one-time-dialog.blp:155
 msgid "Blue"
-msgstr ""
+msgstr "Modrá"
 
 #: data/ui/med-dialog.blp:178 data/ui/one-time-dialog.blp:167
 msgid "Purple"
-msgstr ""
+msgstr "Fialová"
 
 #: data/ui/med-dialog.blp:188 data/ui/one-time-dialog.blp:177
 msgid "Unit"
-msgstr ""
+msgstr "Jednotka"
 
 #: data/ui/med-dialog.blp:197
 msgid "Icon"
-msgstr ""
+msgstr "Ikona"
 
 #. TRANSLATORS: Tooltip for the icons (from Pill until Potion)
 #: data/ui/med-dialog.blp:226
 msgid "Pill"
-msgstr ""
+msgstr "Tabletka"
 
 #: data/ui/med-dialog.blp:242
 msgid "Alternative Pill"
-msgstr ""
+msgstr "Alternatívna tabletka"
 
 #: data/ui/med-dialog.blp:258
 msgid "Capsule"
-msgstr ""
+msgstr "Kapsula"
 
 #: data/ui/med-dialog.blp:274
 msgid "Round Pill"
-msgstr ""
+msgstr "Okrúhla tabletka"
 
 #: data/ui/med-dialog.blp:290
 msgid "Alternative Round Pill"
-msgstr ""
+msgstr "Alternatívna okrúhla tabletka"
 
 #: data/ui/med-dialog.blp:306
 msgid "Ampoule"
-msgstr ""
+msgstr "Ampulka"
 
 #: data/ui/med-dialog.blp:322
 msgid "Injection"
-msgstr ""
+msgstr "Injekcia"
 
 #: data/ui/med-dialog.blp:338
 msgid "Square Pill"
-msgstr ""
+msgstr "Štvorcová tabletka"
 
 #: data/ui/med-dialog.blp:354
 msgid "Alternative Square Pill"
-msgstr ""
+msgstr "Alternatívna štvorcová tabletka"
 
 #: data/ui/med-dialog.blp:370
 msgid "Triangle pill"
-msgstr ""
+msgstr "Trojuholníková tabletka"
 
 #: data/ui/med-dialog.blp:386
 msgid "Alternative Triangle Pill"
-msgstr ""
+msgstr "Alternatívna trojuholníková tabletka"
 
 #: data/ui/med-dialog.blp:402
 msgid "Bottle"
-msgstr ""
+msgstr "Fľaštička"
 
 #: data/ui/med-dialog.blp:418
 msgid "Drops"
-msgstr ""
+msgstr "Kvapky"
 
 #: data/ui/med-dialog.blp:434
 msgid "Potion"
-msgstr ""
+msgstr "Elixír"
 
 #: data/ui/med-dialog.blp:457
 msgid "Every Day"
-msgstr ""
+msgstr "Každý deň"
 
 #: data/ui/med-dialog.blp:473
 msgid "Choose Days"
-msgstr ""
+msgstr "Vybrať dni"
 
 #: data/ui/med-dialog.blp:572
 msgid "Choose Day"
-msgstr ""
+msgstr "Vybrať deň"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
-msgstr ""
+msgstr "Zmeniť cyklus"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
-msgstr ""
+msgstr "Aktívne dni"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
-msgstr ""
+msgstr "Neaktívne dni"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
-msgstr ""
+msgstr "Dnes je deň cyklu…"
+
+#: data/ui/med-dialog.blp:688
+msgid "Increase Notification Priority"
+msgstr "Zvýšiť prioritu upozornení"
+
+#: data/ui/med-dialog.blp:689
+msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
+msgstr "Zobraziť v režime celej obrazovky alebo so zapnutým režimom 'Nerušiť'"
+
+#: data/ui/med-dialog.blp:693
+msgid "Recurring Notifications"
+msgstr "Opakované upozornenia"
 
 #: data/ui/med-dialog.blp:694
-msgid "Increase Notification Priority"
-msgstr ""
-
-#: data/ui/med-dialog.blp:695
-msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
-msgstr ""
+msgid "Renotify until it's confirmed or skipped"
+msgstr "Opakovane upozorniť, kým nebude potvrdené alebo vynechané"
 
 #: data/ui/med-dialog.blp:699
-msgid "Recurring Notifications"
-msgstr ""
-
-#: data/ui/med-dialog.blp:700
-msgid "Renotify until it's confirmed or skipped"
-msgstr ""
-
-#: data/ui/med-dialog.blp:705
 msgid "Interval in Minutes"
-msgstr ""
+msgstr "Interval v minútach"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
-msgstr ""
+msgstr "Zásoby"
+
+#: data/ui/med-dialog.blp:713
+msgid "Manage your stock"
+msgstr "Spravujte svoje zásoby"
 
 #: data/ui/med-dialog.blp:719
-msgid "Manage your stock"
-msgstr ""
-
-#: data/ui/med-dialog.blp:725
 msgid "Current"
-msgstr ""
+msgstr "Aktuálne"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
-msgstr ""
+msgstr "Pripomenúť pri"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
-msgstr ""
+msgstr "Množstvo doplnenia"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
-msgstr ""
+msgstr "Nastaviť dátum začiatku a konca"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
-msgstr ""
+msgstr "Vybrať dátum"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
-msgstr ""
+msgstr "Označiť ako potvrdené"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
 msgstr ""
+"Ak nie je ručne potvrdené alebo vynechané, zaznamená sa v histórii ako "
+"potvrdené a zníži zásoby, ak je to povolené"
 
 #: data/ui/one-time-dialog.blp:44
 msgid "From Treatment List"
-msgstr ""
+msgstr "Zo zoznamu liečieb"
 
 #: data/ui/one-time-dialog.blp:182
 msgid "Amount"
-msgstr ""
+msgstr "Množstvo"
 
 #: data/ui/preferences.blp:7 data/ui/window.blp:338
 msgid "Preferences"
-msgstr ""
+msgstr "Nastavenia"
 
 #: data/ui/preferences.blp:17
 msgid "Auto-Start at Login"
-msgstr ""
+msgstr "Automaticky spustiť pri prihlásení"
 
 #: data/ui/preferences.blp:28
 msgid "Auto-Clear History"
-msgstr ""
+msgstr "Automaticky vymazať históriu"
 
 #: data/ui/preferences.blp:29
 msgid "Keeps a maximum of 30 days"
-msgstr ""
+msgstr "Uchováva najviac 30 dní"
 
 #: data/ui/preferences.blp:40
 msgid "Low Stock Notification"
-msgstr ""
+msgstr "Upozornenie na nízku zásobu"
 
 #: data/ui/preferences.blp:41
 msgid "Send reminders when treatments are low in stock"
-msgstr ""
+msgstr "Odosielať pripomienky, keď majú liečby nízku zásobu"
 
 #: data/ui/preferences.blp:52
 msgid "Notification Sound"
-msgstr ""
+msgstr "Zvuk upozornenia"
 
 #: data/ui/preferences.blp:63
 msgid "Notification Buttons"
-msgstr ""
+msgstr "Tlačidlá upozornení"
 
 #: data/ui/preferences.blp:64
 msgid "Show or hide confirm/skip"
-msgstr ""
+msgstr "Zobraziť alebo skryť potvrdiť/vynechať"
 
 #: data/ui/preferences.blp:98
 msgid "Export History As"
-msgstr ""
+msgstr "Exportovať históriu ako"
 
 #: data/ui/preferences.blp:121
 msgid "Export Treatments As"
-msgstr ""
+msgstr "Exportovať liečby ako"
 
 #: data/ui/shortcuts-dialog.blp:8
 msgid "Shortcuts"
-msgstr ""
+msgstr "Skratky"
 
 #: data/ui/shortcuts-dialog.blp:11
 msgctxt "shortcut window"
 msgid "Show/Hide 'As Needed'"
-msgstr ""
+msgstr "Zobraziť/skryť 'Podľa potreby'"
 
 #: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
 msgid "New One-Time Entry"
-msgstr ""
+msgstr "Nový jednorazový záznam"
 
 #: data/ui/shortcuts-dialog.blp:21
 msgctxt "shortcut window"
 msgid "Add New Treatment"
-msgstr ""
+msgstr "Pridať novú liečbu"
 
 #: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
 msgid "Show Shortcuts"
-msgstr ""
+msgstr "Zobraziť skratky"
 
 #: data/ui/shortcuts-dialog.blp:31
 msgctxt "shortcut window"
 msgid "Quit"
-msgstr ""
+msgstr "Ukončiť"
 
 #: data/ui/window.blp:23
 msgid "Show/Hide 'As Needed'"
-msgstr ""
+msgstr "Zobraziť/skryť 'Podľa potreby'"
 
 #: data/ui/window.blp:31
 msgid "Search"
-msgstr ""
+msgstr "Hľadať"
 
 #: data/ui/window.blp:39
 msgid "Sort Treatments"
-msgstr ""
+msgstr "Zoradiť liečby"
 
 #: data/ui/window.blp:48
 msgid "Main Menu"
-msgstr ""
+msgstr "Hlavná ponuka"
 
 #: data/ui/window.blp:61
 msgid "Search…"
-msgstr ""
+msgstr "Hľadať…"
 
 #: data/ui/window.blp:71
 msgid "Today"
-msgstr ""
+msgstr "Dnes"
 
 #: data/ui/window.blp:117 data/ui/window.blp:210
 msgid "Unselect"
-msgstr ""
+msgstr "Zrušiť výber"
 
 #: data/ui/window.blp:220
 msgid "Remove Entries"
-msgstr ""
+msgstr "Odstrániť záznamy"
 
 #: data/ui/window.blp:300
 msgid "Name Ascending"
-msgstr ""
+msgstr "Názov vzostupne"
 
 #: data/ui/window.blp:306
 msgid "Remaining Stock (Lowest First)"
-msgstr ""
+msgstr "Zostávajúca zásoba (od najnižšej)"
 
 #: data/ui/window.blp:312
 msgid "Remaining Stock (Highest First)"
-msgstr ""
+msgstr "Zostávajúca zásoba (od najvyššej)"
 
 #: data/ui/window.blp:318
 msgid "As Needed Last"
-msgstr ""
+msgstr "'Podľa potreby' na konci"
 
 #: data/ui/window.blp:324
 msgid "Ended Last"
-msgstr ""
+msgstr "Ukončené na konci"
 
 #: data/ui/window.blp:330
 msgid "As Needed/Ended Last"
-msgstr ""
+msgstr "'Podľa potreby'/ukončené na konci"
 
 #: data/ui/window.blp:343
 msgid "Keyboard Shortcuts"
-msgstr ""
+msgstr "Klávesové skratky"
 
 #: data/ui/window.blp:348
 msgid "About Dosage"
-msgstr ""
+msgstr "O aplikácii Dávkovanie"

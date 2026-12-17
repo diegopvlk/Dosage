@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2025-12-22 17:18+0000\n"
 "Last-Translator: Loc Huynh <huynhloc.contact@gmail.com>\n"
 "Language-Team: Vietnamese <https://hosted.weblate.org/projects/dosage/dosage/"
@@ -23,7 +23,7 @@ msgstr ""
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Dosage"
@@ -56,12 +56,12 @@ msgstr "Lịch sử — Xem những loại thuốc bạn đã dùng, bỏ qua ho
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:29
 msgid "Dosage management — Multiple doses with different times"
-msgstr "Quản lý Dosage — Nhiều liều với thời gian khác nhau"
+msgstr "Quản lý liều lượng — Nhiều liều với thời gian khác nhau"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:30
 msgid ""
 "Frequency modes — Every day, specific days, cycle or just when necessary"
-msgstr "Chế độ tần số — Hàng ngày, ngày cụ thể, chu kỳ hoặc chỉ khi cần thiết"
+msgstr "Chế độ tần suất — Hàng ngày, ngày cụ thể, chu kỳ hoặc chỉ khi cần thiết"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:31
 msgid "Color and icon — Give a shape for your treatment"
@@ -87,7 +87,7 @@ msgstr "Cửa sổ tùy chọn Dosage trong chủ đề sáng"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:54
 msgid "Dosage edit treatment window in light theme"
-msgstr "Cửa sổ điều trị chỉnh sửa Dosage trong chủ đề sáng"
+msgstr "Cửa sổ chỉnh sửa điều trị của Dosage trong chủ đề sáng"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:59
 msgid "Dosage today window in dark theme"
@@ -189,7 +189,7 @@ msgstr "ngày không dùng thuốc"
 msgid "As Needed"
 msgstr "Khi cần thiết"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Khoảng thời gian"
 
@@ -197,7 +197,7 @@ msgstr "Khoảng thời gian"
 msgid "Started on"
 msgstr "Đã bắt đầu lúc"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "Bắt đầu"
 
@@ -205,14 +205,14 @@ msgstr "Bắt đầu"
 msgid "Ended on"
 msgstr "Đã kết thúc vào"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "Kết thúc"
 
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:44
 #: data/ui/window.blp:234
 msgid "Treatments"
-msgstr "Phương pháp đIều trị"
+msgstr "Phương pháp điều trị"
 
 #: src/utils/getTreatmentsExportFile.js:184
 msgid "Generated on"
@@ -220,7 +220,7 @@ msgstr "Được tạo vào"
 
 #: src/utils/getTreatmentsExportFile.js:187
 msgid "Ongoing"
-msgstr "Đang"
+msgstr "Đang diễn ra"
 
 #: src/utils/getTreatmentsExportFile.js:188
 msgid "Non-scheduled"
@@ -317,7 +317,7 @@ msgstr "Chọn ít nhất một ngày"
 
 #: src/medDialog.js:527 src/oneTimeDialog.js:187
 msgid "Name Already on Treatment List"
-msgstr "Tên đã có trong Danh sách điều trị"
+msgstr "Tên đã có trong danh sách điều trị"
 
 #: src/medDialog.js:542
 msgid "Duplicated Time"
@@ -338,7 +338,7 @@ msgstr "%s sẽ bị xóa"
 msgid "Cancel"
 msgstr "Hủy"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Xóa"
 
@@ -355,12 +355,12 @@ msgstr "Viên thuốc"
 msgid "Accept to allow running in the background and receive notifications"
 msgstr "Chấp nhận cho phép chạy ngầm và nhận thông báo"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "Đã xảy ra sự cố"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Đóng"
 
@@ -373,7 +373,7 @@ msgstr "Loại bỏ liều thuốc"
 msgid "Change Time"
 msgstr "Thay đổi thời gian"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
 msgstr "Thay đổi liều thuốc"
 
@@ -399,7 +399,7 @@ msgstr "Tùy chọn"
 #, javascript-format
 msgid "%d Remaining"
 msgid_plural "%d Remaining"
-msgstr[0] "%d Còn lại"
+msgstr[0] "%d còn lại"
 
 #. TRANSLATORS: label for when duration is enabled
 #: src/treatmentsFactory.js:256
@@ -414,7 +414,7 @@ msgstr "Cho đến khi"
 msgid "Next Dose"
 msgstr "Liều thuốc tiếp theo"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Lời nhắc"
 
@@ -423,59 +423,59 @@ msgstr "Lời nhắc"
 msgid "You have treatments low in stock"
 msgstr "Bạn có phương pháp điều trị sắp hết trong lượng dự trữ"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "Hiện tất cả"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "Hiện ít hơn"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "Không tìm thấy kết quả nào"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
 msgstr "Không lịch sử"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
 msgstr "Không phương pháp điều trị"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "Tất cả đã xong cho hôm nay"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Xác nhận"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "Xác nhận tất cả"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Bỏ qua"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "Bỏ qua tất cả"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "và %d nữa"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "Mục nhập một lần"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Thoát"
 
@@ -522,7 +522,7 @@ msgstr "Lục"
 
 #: data/ui/med-dialog.blp:166 data/ui/one-time-dialog.blp:155
 msgid "Blue"
-msgstr "Xanh Dương"
+msgstr "Xanh dương"
 
 #: data/ui/med-dialog.blp:178 data/ui/one-time-dialog.blp:167
 msgid "Purple"
@@ -591,7 +591,7 @@ msgstr "Giọt"
 
 #: data/ui/med-dialog.blp:434
 msgid "Potion"
-msgstr "Phân lượng"
+msgstr "Thuốc nước"
 
 #: data/ui/med-dialog.blp:457
 msgid "Every Day"
@@ -605,77 +605,77 @@ msgstr "Chọn các ngày"
 msgid "Choose Day"
 msgstr "Chọn ngày"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "Thay đổi chu kỳ"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "Số ngày hoạt động"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "Số ngày không hoạt động"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
-msgstr "Hôm nay là Ngày chu kỳ…"
+msgstr "Hôm nay là ngày chu kỳ…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "Tăng mức độ ưu tiên thông báo"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr "Hiển thị ở chế độ toàn màn hình hoặc bật 'Không làm phiền'"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "Thông báo định kỳ"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Thông báo lại cho đến khi được xác nhận hoặc bị bỏ qua"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "Khoảng thời gian tính bằng phút"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Dự trữ"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "Quản lý lượng dự trữ của bạn"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
 msgstr "Hiện tại"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "Nhắc tôi lúc"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
 msgstr "Số lượng làm đầy"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Đặt ngày bắt đầu và ngày kết thúc"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "Chọn ngày"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
-msgstr "Đánh dấu là Đã xác nhận"
+msgstr "Đánh dấu là đã xác nhận"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -685,7 +685,7 @@ msgstr ""
 
 #: data/ui/one-time-dialog.blp:44
 msgid "From Treatment List"
-msgstr "Từ Danh sách điều trị"
+msgstr "Từ danh sách điều trị"
 
 #: data/ui/one-time-dialog.blp:182
 msgid "Amount"
@@ -729,11 +729,11 @@ msgstr "Hiển thị hoặc ẩn xác nhận/bỏ qua"
 
 #: data/ui/preferences.blp:98
 msgid "Export History As"
-msgstr "Xuất Lịch sử như"
+msgstr "Xuất lịch sử như"
 
 #: data/ui/preferences.blp:121
 msgid "Export Treatments As"
-msgstr "Xuất Phương pháp điều trị như"
+msgstr "Xuất phương pháp điều trị như"
 
 #: data/ui/shortcuts-dialog.blp:8
 msgid "Shortcuts"
@@ -742,7 +742,7 @@ msgstr "Phím tắt"
 #: data/ui/shortcuts-dialog.blp:11
 msgctxt "shortcut window"
 msgid "Show/Hide 'As Needed'"
-msgstr "Hiện/Ẩn 'Khi cần thiết'"
+msgstr "Hiện/ẩn 'Khi cần thiết'"
 
 #: data/ui/shortcuts-dialog.blp:16
 msgctxt "shortcut window"
@@ -757,7 +757,7 @@ msgstr "Thêm điều trị mới"
 #: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
 msgid "Show Shortcuts"
-msgstr "Hiển Thị Phím Tắt"
+msgstr "Hiển thị phím tắt"
 
 #: data/ui/shortcuts-dialog.blp:31
 msgctxt "shortcut window"
@@ -766,7 +766,7 @@ msgstr "Thoát"
 
 #: data/ui/window.blp:23
 msgid "Show/Hide 'As Needed'"
-msgstr "Hiện/Ẩn 'Khi cần thiết'"
+msgstr "Hiện/ẩn 'Khi cần thiết'"
 
 #: data/ui/window.blp:31
 msgid "Search"
@@ -802,11 +802,11 @@ msgstr "Tên tăng dần"
 
 #: data/ui/window.blp:306
 msgid "Remaining Stock (Lowest First)"
-msgstr "Lượng dự trữ còn lại (Thấp nhất trước)"
+msgstr "Lượng dự trữ còn lại (thấp nhất trước)"
 
 #: data/ui/window.blp:312
 msgid "Remaining Stock (Highest First)"
-msgstr "Lượng dự trữ còn lại (Cao nhất trước)"
+msgstr "Lượng dự trữ còn lại (cao nhất trước)"
 
 #: data/ui/window.blp:318
 msgid "As Needed Last"
@@ -818,7 +818,7 @@ msgstr "Đã kết thúc cuối"
 
 #: data/ui/window.blp:330
 msgid "As Needed/Ended Last"
-msgstr "Khi cần thiết cuối cùng"
+msgstr "Khi cần thiết/Đã kết thúc cuối cùng"
 
 #: data/ui/window.blp:343
 msgid "Keyboard Shortcuts"
@@ -839,17 +839,17 @@ msgstr "Giới thiệu về Dosage"
 
 #~ msgctxt "shortcut window"
 #~ msgid "General"
-#~ msgstr "Tổng Quan"
+#~ msgstr "Tổng quan"
 
 #~ msgctxt "shortcut window"
 #~ msgid "Preferences"
-#~ msgstr "Tùy Chọn"
+#~ msgstr "Tùy chọn"
 
 #~ msgid "After meal"
 #~ msgstr "Sau bữa ăn"
 
 #~ msgid "Refill Stock"
-#~ msgstr "Làm Đầy Lượng Dự Trữ"
+#~ msgstr "Làm đầy lượng dự trữ"
 
 #~ msgid "Low Stock"
-#~ msgstr "Ít Lượng Dự Trữ"
+#~ msgstr "Ít lượng dự trữ"

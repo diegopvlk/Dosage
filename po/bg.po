@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-06-22 13:10+0000\n"
 "Last-Translator: Kiril Panayotov <eccyboo@protonmail.com>\n"
 "Language-Team: Bulgarian <https://hosted.weblate.org/projects/dosage/dosage/"
@@ -17,14 +17,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Weblate 2026.7.dev0\n"
 
 #. TRANSLATORS: App name, translate to your language and follow the capitalization
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "Дозировка"
@@ -39,9 +39,9 @@ msgid ""
 "multiple doses, flexible frequency, customization, stock monitoring, and "
 "duration control"
 msgstr ""
-"Лесно управлявайте и следете лечението си с „Дозировка“: Известия, История, "
-"Многократни Дози, Управление на Периоди, Персонализация, Следене на Запаса, "
-"и Контрол на Продължителността"
+"Лесно управлявайте и следете лечението си с „Дозировка“: известия, история, "
+"многократни дози, управление на периоди, персонализация, следене на запаса "
+"и контрол на продължителността"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:25
 msgid "Features:"
@@ -49,35 +49,35 @@ msgstr "Функции:"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:27
 msgid "Notifications — Get reminders at the right time"
-msgstr "Известия — Получавайте напомняния в точния момент"
+msgstr "Известия — получавайте напомняния в точния момент"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:28
 msgid "History — See which medications you took, skipped or missed"
-msgstr "История — Вижте кои лекарства сте приемали, пропускали или изпуснали"
+msgstr "История — вижте кои лекарства сте приемали, пропускали или изпуснали"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:29
 msgid "Dosage management — Multiple doses with different times"
-msgstr "Управление на дозировката — Многократни дози по различно време"
+msgstr "Управление на дозировката — многократни дози по различно време"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:30
 msgid ""
 "Frequency modes — Every day, specific days, cycle or just when necessary"
 msgstr ""
-"Режими на период — Всеки ден, определени дни, цикъл или само при необходимост"
+"Режими на период — всеки ден, определени дни, цикъл или само при необходимост"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:31
 msgid "Color and icon — Give a shape for your treatment"
-msgstr "Цвят и иконка - Дайте форма на лечението си"
+msgstr "Цвят и иконка - дайте форма на лечението си"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:32
 msgid "Inventory tracking — Monitor your stock and get reminded when it's low"
 msgstr ""
-"Следене на запаса — Следете запаса си и получавайте напомняне, когато е "
+"Следене на запаса — следете запаса си и получавайте напомняне, когато е "
 "близо до изчерпване"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:33
 msgid "Duration — Define the start and end dates"
-msgstr "Продължителност — Дефинирайте началната и крайната дата"
+msgstr "Продължителност — дефинирайте началната и крайната дата"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:44
 msgid "Dosage today window in light theme"
@@ -98,7 +98,7 @@ msgstr "„Дозировка“ прозореца за „Днес“ в тъ�
 #. TRANSLATORS: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
 #: data/io.github.diegopvlk.Dosage.desktop.in:10
 msgid "Medication;Tracker;Reminder;Today;Treatments;Pill;Drug;Remedy;"
-msgstr "Лекарства;Следене;Напомняне:Днес;Лечение;Хапче;Лекарство;"
+msgstr "Лекарства;Следене;Напомняне;Днес;Лечение;Хапче;Лекарство;"
 
 #: src/utils/getHistoryExportFile.js:10 src/utils/getHistoryExportFile.js:81
 #: data/ui/one-time-dialog.blp:232
@@ -131,12 +131,12 @@ msgstr "Часът е потвърден"
 #: src/utils/getHistoryExportFile.js:38 src/utils/getHistoryExportFile.js:117
 #: src/editHistDialog.js:68 src/historyFactory.js:186
 msgid "Missed"
-msgstr "Изпуснати"
+msgstr "Изпуснато"
 
 #: src/utils/getHistoryExportFile.js:41 src/utils/getHistoryExportFile.js:121
 #: src/historyFactory.js:183 data/ui/edit-hist-dialog.blp:111
 msgid "Skipped"
-msgstr "Пропуснати"
+msgstr "Пропуснато"
 
 #: src/utils/getHistoryExportFile.js:44 src/utils/getHistoryExportFile.js:55
 #: src/utils/getHistoryExportFile.js:125 src/utils/getHistoryExportFile.js:138
@@ -189,7 +189,7 @@ msgstr "дни без"
 msgid "As Needed"
 msgstr "При необходимост"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "Продължителност"
 
@@ -197,7 +197,7 @@ msgstr "Продължителност"
 msgid "Started on"
 msgstr "Започнат от"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "Начало"
 
@@ -205,7 +205,7 @@ msgstr "Начало"
 msgid "Ended on"
 msgstr "Завършено на"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "Край"
 
@@ -224,11 +224,11 @@ msgstr "Текущ"
 
 #: src/utils/getTreatmentsExportFile.js:188
 msgid "Non-scheduled"
-msgstr ""
+msgstr "Без график"
 
 #: src/utils/getTreatmentsExportFile.js:189
 msgid "Finished"
-msgstr ""
+msgstr "Завършен"
 
 #: src/utils/locale.js:33
 msgid "Weekends"
@@ -248,7 +248,7 @@ msgstr "Потвърдено в"
 
 #: src/editHistDialog.js:64 src/editHistDialog.js:114
 msgid "Skipped At"
-msgstr "Пропуснати в"
+msgstr "Пропуснато в"
 
 #: src/historyFactory.js:47
 msgid "Select to be Removed"
@@ -336,7 +336,7 @@ msgstr "%s ще бъде изтрит"
 msgid "Cancel"
 msgstr "Отказване"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "Изтриване"
 
@@ -354,12 +354,12 @@ msgid "Accept to allow running in the background and receive notifications"
 msgstr ""
 "Приемете, за да позволите работа във фонов режим и получаване на известия"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "Възникна проблем"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "Затваряне"
 
@@ -372,7 +372,7 @@ msgstr "Премахване на дозата"
 msgid "Change Time"
 msgstr "Променяне на часа"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
 msgstr "Променяне на дозата"
 
@@ -398,8 +398,8 @@ msgstr "Опции"
 #, javascript-format
 msgid "%d Remaining"
 msgid_plural "%d Remaining"
-msgstr[0] "%d Оставащо"
-msgstr[1] "%d Оставащо"
+msgstr[0] "%d оставащо"
+msgstr[1] "%d оставащи"
 
 #. TRANSLATORS: label for when duration is enabled
 #: src/treatmentsFactory.js:256
@@ -414,7 +414,7 @@ msgstr "До"
 msgid "Next Dose"
 msgstr "Следваща доза"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "Напомняне"
 
@@ -423,64 +423,60 @@ msgstr "Напомняне"
 msgid "You have treatments low in stock"
 msgstr "Имате лечения с малко запас"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "Покажи всичко"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "Покажи по-малко"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "Не са намерени резултати"
 
-#: src/window.js:649 src/window.js:1519
-#, fuzzy
-#| msgid "History"
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
-msgstr "История"
+msgstr "Няма история"
 
-#: src/window.js:819 data/ui/window.blp:260
-#, fuzzy
-#| msgid "Treatments"
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
-msgstr "Лечения"
+msgstr "Няма лечения"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "Всичко е готово за днес"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "Потвърждаване"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "Потвърждаване на всички"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "Пропускане"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "Пропускане на всички"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "и още %d"
 msgstr[1] "и още %d"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "Еднократен запис"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "Спиране на програмата"
 
@@ -523,7 +519,7 @@ msgstr "Зелено"
 
 #: data/ui/med-dialog.blp:154 data/ui/one-time-dialog.blp:143
 msgid "Cyan"
-msgstr "Синьо-зелен"
+msgstr "Синьо-зелено"
 
 #: data/ui/med-dialog.blp:166 data/ui/one-time-dialog.blp:155
 msgid "Blue"
@@ -600,7 +596,7 @@ msgstr "Отвара"
 
 #: data/ui/med-dialog.blp:457
 msgid "Every Day"
-msgstr "Всяки ден"
+msgstr "Всеки ден"
 
 #: data/ui/med-dialog.blp:473
 msgid "Choose Days"
@@ -610,79 +606,79 @@ msgstr "Избиране на дни"
 msgid "Choose Day"
 msgstr "Изберете ден"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "Променяне на цикъла"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "Активни дни"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "Неактивни дни"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "Ден на цикъл…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "Увеличаване на приоритета на известията"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr ""
 "Прави така, че известието да се показва в режим на цял екран или дори ако "
-"режим „Не безпокойте!“ е активирано"
+"режим „Не безпокойте!“ е активиран"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "Повтарящи се известия"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "Повторно известяване, докато не бъде потвърдено или пропуснато"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "Интервал в минути"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "Запас"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
-msgstr "Управление на стоката"
+msgstr "Управление на запаса"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
 msgstr "Сегашен"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
-msgstr "Напомнете ме в"
+msgstr "Напомнете ми при"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
-msgstr "Презареждане на бройката"
+msgstr "Количество за презареждане"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "Задаване на начална и крайна дата"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "Избиране на дата"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "Маркиране като потвърдено"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -743,32 +739,23 @@ msgid "Export Treatments As"
 msgstr "Изнасяне на леченията като"
 
 #: data/ui/shortcuts-dialog.blp:8
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Show Shortcuts"
 msgid "Shortcuts"
-msgstr "Показване на клавишните комбинации"
+msgstr "Клавишни комбинации"
 
 #: data/ui/shortcuts-dialog.blp:11
-#, fuzzy
-#| msgid "Show/Hide 'As Needed'"
 msgctxt "shortcut window"
 msgid "Show/Hide 'As Needed'"
-msgstr "Показване/скриване „при необходимост“"
+msgstr "Показване/скриване на „При необходимост“"
 
 #: data/ui/shortcuts-dialog.blp:16
-#, fuzzy
-#| msgid "One-Time Entry"
 msgctxt "shortcut window"
 msgid "New One-Time Entry"
-msgstr "Еднократен запис"
+msgstr "Нов еднократен запис"
 
 #: data/ui/shortcuts-dialog.blp:21
-#, fuzzy
-#| msgid "New Treatment"
 msgctxt "shortcut window"
 msgid "Add New Treatment"
-msgstr "Ново лечение"
+msgstr "Добавяне на ново лечение"
 
 #: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
@@ -814,7 +801,7 @@ msgstr "Премахване на записите"
 
 #: data/ui/window.blp:300
 msgid "Name Ascending"
-msgstr "Поимено в растящ ред"
+msgstr "По име във възходящ ред"
 
 #: data/ui/window.blp:306
 msgid "Remaining Stock (Lowest First)"
@@ -825,29 +812,20 @@ msgid "Remaining Stock (Highest First)"
 msgstr "Оставащ запас (в низходящ ред)"
 
 #: data/ui/window.blp:318
-#, fuzzy
-#| msgid "As Needed"
 msgid "As Needed Last"
-msgstr "При необходимост"
+msgstr "„При необходимост“ накрая"
 
 #: data/ui/window.blp:324
-#, fuzzy
-#| msgid "Ended on"
 msgid "Ended Last"
-msgstr "Завършено на"
+msgstr "Завършените накрая"
 
 #: data/ui/window.blp:330
-#, fuzzy
-#| msgid "As Needed"
 msgid "As Needed/Ended Last"
-msgstr "При необходимост"
+msgstr "„При необходимост“/завършените накрая"
 
 #: data/ui/window.blp:343
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Show Shortcuts"
 msgid "Keyboard Shortcuts"
-msgstr "Показване на клавишните комбинации"
+msgstr "Клавишни комбинации"
 
 #: data/ui/window.blp:348
 msgid "About Dosage"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2026-06-29 20:29+0000\n"
 "Last-Translator: தமிழ்நேரம் <tamilneram247@gmail.com>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/dosage/dosage/ta/"
@@ -23,7 +23,7 @@ msgstr ""
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "அளவு"
@@ -89,7 +89,7 @@ msgstr "ஒளி கருப்பொருளில் அளவு விர
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:54
 msgid "Dosage edit treatment window in light theme"
-msgstr "ஒளி கருப்பொருளில் மருத்தீடு சாளரத்தை திருத்து"
+msgstr "ஒளி கருப்பொருளில் சிகிச்சை திருத்த சாளரம்"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:59
 msgid "Dosage today window in dark theme"
@@ -182,14 +182,14 @@ msgstr "நாள்(கள்) அன்று"
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:111
 msgid "day(s) off"
-msgstr "நாட்கள்) விடுமுறை"
+msgstr "நாள்(கள்) விடுமுறை"
 
 #: src/utils/getTreatmentsExportFile.js:122 src/todayFactory.js:41
 #: src/treatmentsFactory.js:300 data/ui/med-dialog.blp:461
 msgid "As Needed"
 msgstr "தேவைப்படும்போது"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "காலம்"
 
@@ -197,7 +197,7 @@ msgstr "காலம்"
 msgid "Started on"
 msgstr "அன்று தொடங்கியது"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
 msgstr "தொடங்கு"
 
@@ -205,7 +205,7 @@ msgstr "தொடங்கு"
 msgid "Ended on"
 msgstr "முடிந்தது"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
 msgstr "முடிவு"
 
@@ -299,7 +299,7 @@ msgstr "சுழற்சி"
 
 #: src/medDialog.js:467 data/ui/med-dialog.blp:452
 msgid "Frequency"
-msgstr "மீடிறன், மீள்திறன், நிகழ்வெண், நிகழ்வு"
+msgstr "அதிர்வெண்"
 
 #: src/medDialog.js:500
 msgid "Empty Name"
@@ -336,7 +336,7 @@ msgstr "%s நீக்கப்படும்"
 msgid "Cancel"
 msgstr "ரத்துசெய்"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "நீக்கு"
 
@@ -353,12 +353,12 @@ msgstr "மாத்திரை (கள்)"
 msgid "Accept to allow running in the background and receive notifications"
 msgstr "பின்னணியில் இயங்க அனுமதிப்பதை ஏற்றுக்கொண்டு அறிவிப்புகளைப் பெறுங்கள்"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "ஒரு சிக்கல் ஏற்பட்டுள்ளது"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "மூடு"
 
@@ -371,7 +371,7 @@ msgstr "அளவை அகற்று"
 msgid "Change Time"
 msgstr "நேரத்தை மாற்றவும்"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
 msgstr "அளவை மாற்றவும்"
 
@@ -413,7 +413,7 @@ msgstr "வரை"
 msgid "Next Dose"
 msgstr "அடுத்த டோச்"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "நினைவூட்டல்"
 
@@ -422,60 +422,60 @@ msgstr "நினைவூட்டல்"
 msgid "You have treatments low in stock"
 msgstr "உங்களிடம் சிகிச்சைகள் குறைவாக உள்ளன"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "அனைத்தையும் காட்டு"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "குறைவாக காட்டு"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "முடிவுகள் எதுவும் கிடைக்கவில்லை"
 
-#: src/window.js:649 src/window.js:1519
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
 msgstr "வரலாறு இல்லை"
 
-#: src/window.js:819 data/ui/window.blp:260
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
 msgstr "சிகிச்சைகள் இல்லை"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "அனைத்தும் இன்று செய்யப்படுகின்றன"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "உறுதிப்படுத்தவும்"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "அனைத்தையும் உறுதிப்படுத்தவும்"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "தவிர்"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "அனைத்தையும் தவிர்க்கவும்"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "மற்றும் %d மேலும்"
 msgstr[1] "மற்றும் %d மேலும்"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "ஒரு முறை நுழைவு"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
 msgstr "வெளியேறு"
 
@@ -485,7 +485,7 @@ msgstr "நுழைவு திருத்து"
 
 #: data/ui/med-dialog.blp:7
 msgid "New Treatment"
-msgstr "புதிய மருத்தீடு"
+msgstr "புதிய சிகிச்சை"
 
 #: data/ui/med-dialog.blp:31 data/ui/window.blp:283
 msgid "Add"
@@ -605,79 +605,79 @@ msgstr "நாட்களைத் தேர்வுசெய்க"
 msgid "Choose Day"
 msgstr "நாளைத் தேர்வுசெய்க"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "சுழற்சியை மாற்றவும்"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "நாட்கள் செயலில்"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "நாட்கள் செயலற்றவை"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "இன்று சுழற்சி நாள்…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "அறிவிப்பு முன்னுரிமையை அதிகரிக்கவும்"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr ""
 "முழு அளவிலான பயன்முறையில் அறிவிப்பு காண்பிக்கப்படுகிறது அல்லது 'தொந்தரவு செய்யாதது' "
 "இயக்கப்பட்டிருந்தாலும் கூட"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "தொடர்ச்சியான அறிவிப்புகள்"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
-msgstr "இது உறுதிப்படுத்தப்படும் அல்லது தவிர்க்கப்படும் வரை மறுபெயரிடுங்கள்"
+msgstr "இது உறுதிப்படுத்தப்படும் அல்லது தவிர்க்கப்படும் வரை மறு அறிவிப்பு செய்யவும்"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "நிமிடங்களில் இடைவெளி"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "சரக்கு"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "உங்கள் பங்குகளை நிர்வகிக்கவும்"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
-msgstr "மின்னோட்ட்ம், ஓட்டம்"
+msgstr "தற்போதையது"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "என்னை நினைவூட்டுங்கள்"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
 msgstr "நிரப்புதல் தொகை"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "தொடக்க மற்றும் இறுதி தேதிகளை அமைக்கவும்"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "தேதியைத் தேர்வுசெய்க"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "உறுதிப்படுத்தப்பட்டபடி குறி"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
@@ -687,7 +687,7 @@ msgstr ""
 
 #: data/ui/one-time-dialog.blp:44
 msgid "From Treatment List"
-msgstr "மருத்தீடு பட்டியலிலிருந்து"
+msgstr "சிகிச்சை பட்டியலிலிருந்து"
 
 #: data/ui/one-time-dialog.blp:182
 msgid "Amount"
@@ -776,11 +776,11 @@ msgstr "தேடல்"
 
 #: data/ui/window.blp:39
 msgid "Sort Treatments"
-msgstr "வரிசைப்படுத்து Treatments"
+msgstr "சிகிச்சைகளை வரிசைப்படுத்து"
 
 #: data/ui/window.blp:48
 msgid "Main Menu"
-msgstr "பட்டியல் விளையாடுங்கள்"
+msgstr "முதன்மைப் பட்டி"
 
 #: data/ui/window.blp:61
 msgid "Search…"

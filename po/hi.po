@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.diegopvlk.Dosage\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-09-19 15:35+0300\n"
+"POT-Creation-Date: 2026-12-17 15:00-0300\n"
 "PO-Revision-Date: 2025-02-10 23:31+0000\n"
 "Last-Translator: Diego Povliuk <diego.pvlk@gmail.com>\n"
 "Language-Team: Hindi <https://hosted.weblate.org/projects/dosage/dosage/hi/"
@@ -16,14 +16,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Weblate 5.10-dev\n"
 
 #. TRANSLATORS: App name, translate to your language and follow the capitalization
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:20
 #: data/io.github.diegopvlk.Dosage.desktop.in:3
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:22
-#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1062
+#: src/utils/saveFiles.js:44 src/main.js:59 src/window.js:1064
 #: data/ui/window.blp:6
 msgid "Dosage"
 msgstr "डोसिज"
@@ -80,7 +80,7 @@ msgstr "डोसिज आज खिड़की हल्की थीम म�
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:49
 msgid "Dosage preferences window in light theme"
-msgstr "डोसिज प्राथमिकताएं खिड़की हल्की थीम मे"
+msgstr "डोसिज प्राथमिकताएं खिड़की हल्की थीम में"
 
 #: data/io.github.diegopvlk.Dosage.appdata.xml.in:54
 msgid "Dosage edit treatment window in light theme"
@@ -126,7 +126,7 @@ msgstr "पुष्टि का समय"
 #: src/utils/getHistoryExportFile.js:38 src/utils/getHistoryExportFile.js:117
 #: src/editHistDialog.js:68 src/historyFactory.js:186
 msgid "Missed"
-msgstr "छुट्टा हुआ"
+msgstr "छूटा हुआ"
 
 #: src/utils/getHistoryExportFile.js:41 src/utils/getHistoryExportFile.js:121
 #: src/historyFactory.js:183 data/ui/edit-hist-dialog.blp:111
@@ -152,10 +152,8 @@ msgstr "समय अज्ञात"
 
 #. TRANSLATORS: Context: 1 Pill at 19:00
 #: src/utils/getTreatmentsExportFile.js:69
-#, fuzzy
-#| msgid "Date"
 msgid "at"
-msgstr "तारीख"
+msgstr "पर"
 
 #: src/utils/getTreatmentsExportFile.js:89 data/ui/med-dialog.blp:443
 msgid "Notes"
@@ -174,43 +172,37 @@ msgstr "महीने का दिन"
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:109
 msgid "day(s) on"
-msgstr ""
+msgstr "दिन सक्रिय"
 
 #. TRANSLATORS: Context: 2 day(s) on, 1 day(s) off
 #: src/utils/getTreatmentsExportFile.js:111
 msgid "day(s) off"
-msgstr ""
+msgstr "दिन निष्क्रिय"
 
 #: src/utils/getTreatmentsExportFile.js:122 src/todayFactory.js:41
 #: src/treatmentsFactory.js:300 data/ui/med-dialog.blp:461
 msgid "As Needed"
 msgstr "जब आवश्यक हो"
 
-#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:764
+#: src/utils/getTreatmentsExportFile.js:132 data/ui/med-dialog.blp:758
 msgid "Duration"
 msgstr "अवधि"
 
 #: src/utils/getTreatmentsExportFile.js:135
-#, fuzzy
-#| msgid "Starts On"
 msgid "Started on"
-msgstr "शुरू होता है"
+msgstr "शुरू हुआ"
 
-#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:775
-#, fuzzy
-#| msgid "Starts On"
+#: src/utils/getTreatmentsExportFile.js:136 data/ui/med-dialog.blp:769
 msgid "Start"
-msgstr "शुरू होता है"
+msgstr "प्रारंभ"
 
 #: src/utils/getTreatmentsExportFile.js:138 src/treatmentsFactory.js:258
 msgid "Ended on"
 msgstr "पर समाप्त हुआ"
 
-#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:817
-#, fuzzy
-#| msgid "Ends On"
+#: src/utils/getTreatmentsExportFile.js:138 data/ui/med-dialog.blp:811
 msgid "End"
-msgstr "समाप्त होता है"
+msgstr "समाप्ति"
 
 #: src/utils/getTreatmentsExportFile.js:173 src/utils/saveFiles.js:44
 #: data/ui/window.blp:234
@@ -218,23 +210,20 @@ msgid "Treatments"
 msgstr "उपचार"
 
 #: src/utils/getTreatmentsExportFile.js:184
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "General"
 msgid "Generated on"
-msgstr "सामान्य"
+msgstr "निर्मित"
 
 #: src/utils/getTreatmentsExportFile.js:187
 msgid "Ongoing"
-msgstr ""
+msgstr "जारी"
 
 #: src/utils/getTreatmentsExportFile.js:188
 msgid "Non-scheduled"
-msgstr ""
+msgstr "गैर-निर्धारित"
 
 #: src/utils/getTreatmentsExportFile.js:189
 msgid "Finished"
-msgstr ""
+msgstr "समाप्त"
 
 #: src/utils/locale.js:33
 msgid "Weekends"
@@ -342,7 +331,7 @@ msgstr "%s हटा दिया जाएगा"
 msgid "Cancel"
 msgstr "रद्द करें"
 
-#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:865
+#: src/medDialog.js:589 src/treatmentsFactory.js:130 data/ui/med-dialog.blp:861
 msgid "Delete"
 msgstr "मिटाएं"
 
@@ -359,12 +348,12 @@ msgstr "गोली(यां)"
 msgid "Accept to allow running in the background and receive notifications"
 msgstr "पृष्ठभूमि में चलने और सूचनाएं प्राप्त करने की अनुमति स्वीकार करें"
 
-#: src/prefsDialog.js:74 src/window.js:260
+#: src/prefsDialog.js:74 src/window.js:262
 msgid "An Issue Has Occurred"
 msgstr "एक समस्या उत्पन्न हुई है"
 
-#: src/prefsDialog.js:77 src/window.js:268 src/window.js:290 src/window.js:312
-#: src/window.js:330
+#: src/prefsDialog.js:77 src/window.js:270 src/window.js:292 src/window.js:314
+#: src/window.js:332
 msgid "Close"
 msgstr "बंद करें"
 
@@ -377,7 +366,7 @@ msgstr "खुराक हटाएँ"
 msgid "Change Time"
 msgstr "समय बदलें"
 
-#: src/todayFactory.js:134
+#: src/todayFactory.js:135
 msgid "Change Dose"
 msgstr "खुराक बदलें"
 
@@ -419,7 +408,7 @@ msgstr "तक"
 msgid "Next Dose"
 msgstr "अगली खुराक"
 
-#: src/window.js:174 src/window.js:944
+#: src/window.js:174 src/window.js:946
 msgid "Reminder"
 msgstr "रिमाइंडर"
 
@@ -428,66 +417,62 @@ msgstr "रिमाइंडर"
 msgid "You have treatments low in stock"
 msgstr "आपके पास उपचारों का स्टॉक कम है"
 
-#: src/window.js:493
+#: src/window.js:495
 msgid "Show All"
 msgstr "सब दिखाएँ"
 
-#: src/window.js:516
+#: src/window.js:518
 msgid "Show Less"
 msgstr "कम दिखाएँ"
 
-#: src/window.js:649
+#: src/window.js:651
 msgid "No Results Found"
 msgstr "कोई परिणाम नहीं मिला"
 
-#: src/window.js:649 src/window.js:1519
-#, fuzzy
-#| msgid "History"
+#: src/window.js:651 src/window.js:1521
 msgid "No History"
-msgstr "इतिहास"
+msgstr "कोई इतिहास नहीं"
 
-#: src/window.js:819 data/ui/window.blp:260
-#, fuzzy
-#| msgid "Treatments"
+#: src/window.js:821 data/ui/window.blp:260
 msgid "No Treatments"
-msgstr "उपचार"
+msgstr "कोई उपचार नहीं"
 
-#: src/window.js:819
+#: src/window.js:821
 msgid "All Done for Today"
 msgstr "आज के लिए सब कुछ हो गया"
 
-#: src/window.js:907 src/window.js:1092 data/ui/one-time-dialog.blp:285
+#: src/window.js:909 src/window.js:1094 data/ui/one-time-dialog.blp:285
 #: data/ui/preferences.blp:73
 msgid "Confirm"
 msgstr "पुष्टि करें"
 
-#: src/window.js:907
+#: src/window.js:909
 msgid "Confirm All"
 msgstr "सभी पुष्टि करें"
 
-#: src/window.js:908 data/ui/preferences.blp:84 data/ui/window.blp:146
+#: src/window.js:910 data/ui/preferences.blp:84 data/ui/window.blp:146
 msgid "Skip"
 msgstr "छोड़ें"
 
-#: src/window.js:908
+#: src/window.js:910
 msgid "Skip All"
 msgstr "सभी को छोड़ें"
 
 #. TRANSLATORS: %d is a placeholder for the number of collapsed treatments in a notification
-#: src/window.js:939
+#: src/window.js:941
 #, javascript-format
 msgid "and %d more"
 msgid_plural "and %d more"
 msgstr[0] "और %d अधिक"
 msgstr[1] "और %d अधिक"
 
-#: src/window.js:1092 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
+#: src/window.js:1094 data/ui/one-time-dialog.blp:7 data/ui/window.blp:133
 msgid "One-Time Entry"
 msgstr "एक-बार की प्रविष्टि"
 
-#: src/window.js:1297 data/ui/window.blp:353
+#: src/window.js:1299 data/ui/window.blp:353
 msgid "Quit"
-msgstr "छोड़ें"
+msgstr "बाहर निकलें"
 
 #: data/ui/edit-hist-dialog.blp:7
 msgid "Edit Entry"
@@ -615,81 +600,83 @@ msgstr "दिन चुनें"
 msgid "Choose Day"
 msgstr "दिन चुनें"
 
-#: data/ui/med-dialog.blp:617
+#: data/ui/med-dialog.blp:615
 msgid "Change Cycle"
 msgstr "चक्र बदलें"
 
-#: data/ui/med-dialog.blp:642
+#: data/ui/med-dialog.blp:636
 msgid "Days Active"
 msgstr "सक्रिय दिन"
 
-#: data/ui/med-dialog.blp:656
+#: data/ui/med-dialog.blp:650
 msgid "Days Inactive"
 msgstr "निष्क्रिय दिन"
 
 #. TRANSLATORS: Day in cycle, try to keep it short
-#: data/ui/med-dialog.blp:671
+#: data/ui/med-dialog.blp:665
 msgid "Today is Cycle Day…"
 msgstr "आज चक्र दिवस है…"
 
-#: data/ui/med-dialog.blp:694
+#: data/ui/med-dialog.blp:688
 msgid "Increase Notification Priority"
 msgstr "अधिसूचना प्राथमिकता बढ़ाएं"
 
-#: data/ui/med-dialog.blp:695
+#: data/ui/med-dialog.blp:689
 msgid "Show in fullscreen mode or with 'Do Not Disturb' enabled"
 msgstr "अधिसूचना को फ़ुलस्क्रीन मोड में या 'परेशान न करें' सक्षम होने पर भी दिखाता है"
 
-#: data/ui/med-dialog.blp:699
+#: data/ui/med-dialog.blp:693
 msgid "Recurring Notifications"
 msgstr "आवर्ती सूचनाएं"
 
-#: data/ui/med-dialog.blp:700
+#: data/ui/med-dialog.blp:694
 msgid "Renotify until it's confirmed or skipped"
 msgstr "इसकी पुष्टि होने या छोड़े जाने तक पुनः सूचित करें"
 
-#: data/ui/med-dialog.blp:705
+#: data/ui/med-dialog.blp:699
 msgid "Interval in Minutes"
 msgstr "मिनटों में अंतराल"
 
-#: data/ui/med-dialog.blp:718 data/ui/refill-dialog.blp:36
+#: data/ui/med-dialog.blp:712 data/ui/refill-dialog.blp:36
 msgid "Inventory"
 msgstr "इन्वेंटरी"
 
-#: data/ui/med-dialog.blp:719
+#: data/ui/med-dialog.blp:713
 msgid "Manage your stock"
 msgstr "अपना स्टॉक प्रबंधित करें"
 
-#: data/ui/med-dialog.blp:725
+#: data/ui/med-dialog.blp:719
 msgid "Current"
 msgstr "मौजूदा"
 
-#: data/ui/med-dialog.blp:738
+#: data/ui/med-dialog.blp:732
 msgid "Remind Me At"
 msgstr "मुझे तब याद दिलाएं"
 
-#: data/ui/med-dialog.blp:751
+#: data/ui/med-dialog.blp:745
 msgid "Refill Amount"
-msgstr "फिर से भरने की राशि"
+msgstr "फिर से भरने की मात्रा"
 
-#: data/ui/med-dialog.blp:765
+#: data/ui/med-dialog.blp:759
 msgid "Set start and end dates"
 msgstr "शुरू और अंत तिथियां निर्धारित करें"
 
-#: data/ui/med-dialog.blp:785 data/ui/med-dialog.blp:827
+#: data/ui/med-dialog.blp:779 data/ui/med-dialog.blp:821
 #: data/ui/one-time-dialog.blp:243
 msgid "Choose Date"
 msgstr "तारीख चुनें"
 
-#: data/ui/med-dialog.blp:855
+#: data/ui/med-dialog.blp:849
 msgid "Mark as Confirmed"
 msgstr "पुष्टि के रूप में चिह्नित करें"
 
-#: data/ui/med-dialog.blp:856
+#: data/ui/med-dialog.blp:851
 msgid ""
 "If not manually confirmed or skipped, it will be recorded as confirmed in "
 "history, reducing stock if enabled"
 msgstr ""
+"यदि मैन्युअल रूप से पुष्टि नहीं की जाती या छोड़ा नहीं जाता है, तो इसे इतिहास में पुष्टि के रूप "
+"में दर्ज किया जाएगा, और सक्षम होने पर स्टॉक कम हो जाएगा"
 
 #: data/ui/one-time-dialog.blp:44
 msgid "From Treatment List"
@@ -697,7 +684,7 @@ msgstr "उपचार सूची से"
 
 #: data/ui/one-time-dialog.blp:182
 msgid "Amount"
-msgstr "राशि"
+msgstr "मात्रा"
 
 #: data/ui/preferences.blp:7 data/ui/window.blp:338
 msgid "Preferences"
@@ -721,7 +708,7 @@ msgstr "कम स्टॉक सूचना"
 
 #: data/ui/preferences.blp:41
 msgid "Send reminders when treatments are low in stock"
-msgstr "जब उपचारों का स्टॉक कम हो, तो याद दिलाने के लिए भेजें"
+msgstr "जब उपचारों का स्टॉक कम हो, तो रिमाइंडर भेजें"
 
 #: data/ui/preferences.blp:52
 msgid "Notification Sound"
@@ -736,44 +723,31 @@ msgid "Show or hide confirm/skip"
 msgstr "दिखाएं या छिपाएं पुष्टि करें/छोड़ें"
 
 #: data/ui/preferences.blp:98
-#, fuzzy
-#| msgid "Export History as CSV"
 msgid "Export History As"
-msgstr "इतिहास CSV के रूप में निर्यात करें"
+msgstr "इतिहास इस रूप में निर्यात करें"
 
 #: data/ui/preferences.blp:121
-#, fuzzy
-#| msgid "Empty Treatments"
 msgid "Export Treatments As"
-msgstr "कोई उपचार नहीं"
+msgstr "उपचार इस रूप में निर्यात करें"
 
 #: data/ui/shortcuts-dialog.blp:8
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Show Shortcuts"
 msgid "Shortcuts"
-msgstr "शॉर्टकट दिखाएं"
+msgstr "शॉर्टकट"
 
 #: data/ui/shortcuts-dialog.blp:11
-#, fuzzy
-#| msgid "Show/Hide 'As Needed'"
 msgctxt "shortcut window"
 msgid "Show/Hide 'As Needed'"
-msgstr "दिखाएँ/छिपाएँ 'जब आवश्यक हो'"
+msgstr "'जब आवश्यक हो' दिखाएँ/छिपाएँ"
 
 #: data/ui/shortcuts-dialog.blp:16
-#, fuzzy
-#| msgid "One-Time Entry"
 msgctxt "shortcut window"
 msgid "New One-Time Entry"
-msgstr "एक-बार की प्रविष्टि"
+msgstr "नई एक-बार की प्रविष्टि"
 
 #: data/ui/shortcuts-dialog.blp:21
-#, fuzzy
-#| msgid "New Treatment"
 msgctxt "shortcut window"
 msgid "Add New Treatment"
-msgstr "नया इलाज"
+msgstr "नया उपचार जोड़ें"
 
 #: data/ui/shortcuts-dialog.blp:26
 msgctxt "shortcut window"
@@ -783,21 +757,19 @@ msgstr "शॉर्टकट दिखाएं"
 #: data/ui/shortcuts-dialog.blp:31
 msgctxt "shortcut window"
 msgid "Quit"
-msgstr "छोड़ें"
+msgstr "बाहर निकलें"
 
 #: data/ui/window.blp:23
 msgid "Show/Hide 'As Needed'"
-msgstr "दिखाएँ/छिपाएँ 'जब आवश्यक हो'"
+msgstr "'जब आवश्यक हो' दिखाएँ/छिपाएँ"
 
 #: data/ui/window.blp:31
 msgid "Search"
 msgstr "खोजें"
 
 #: data/ui/window.blp:39
-#, fuzzy
-#| msgid "Treatments"
 msgid "Sort Treatments"
-msgstr "उपचार"
+msgstr "उपचार क्रमबद्ध करें"
 
 #: data/ui/window.blp:48
 msgid "Main Menu"
@@ -821,40 +793,31 @@ msgstr "प्रविष्टियां हटाएँ"
 
 #: data/ui/window.blp:300
 msgid "Name Ascending"
-msgstr ""
+msgstr "नाम (आरोही)"
 
 #: data/ui/window.blp:306
 msgid "Remaining Stock (Lowest First)"
-msgstr ""
+msgstr "शेष स्टॉक (सबसे कम पहले)"
 
 #: data/ui/window.blp:312
 msgid "Remaining Stock (Highest First)"
-msgstr ""
+msgstr "शेष स्टॉक (सबसे अधिक पहले)"
 
 #: data/ui/window.blp:318
-#, fuzzy
-#| msgid "As Needed"
 msgid "As Needed Last"
-msgstr "जब आवश्यक हो"
+msgstr "'जब आवश्यक हो' अंत में"
 
 #: data/ui/window.blp:324
-#, fuzzy
-#| msgid "Ended on"
 msgid "Ended Last"
-msgstr "पर समाप्त हुआ"
+msgstr "समाप्त उपचार अंत में"
 
 #: data/ui/window.blp:330
-#, fuzzy
-#| msgid "As Needed"
 msgid "As Needed/Ended Last"
-msgstr "जब आवश्यक हो"
+msgstr "'जब आवश्यक हो'/समाप्त अंत में"
 
 #: data/ui/window.blp:343
-#, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Show Shortcuts"
 msgid "Keyboard Shortcuts"
-msgstr "शॉर्टकट दिखाएं"
+msgstr "कीबोर्ड शॉर्टकट"
 
 #: data/ui/window.blp:348
 msgid "About Dosage"
