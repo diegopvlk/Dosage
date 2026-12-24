@@ -199,7 +199,8 @@ export function isTodayMedDay(
 export function datesPassedDiff(startDate, endDate) {
 	const start = new Date(startDate).setHours(0, 0, 0, 0);
 	const end = new Date(endDate).setHours(0, 0, 0, 0);
-	const daysDiff = Math.floor((end - start) / 86400000);
+	// round, because a day has 23 or 25 hours when the clocks change
+	const daysDiff = Math.round((end - start) / 86400000);
 	const datesPassed = [];
 
 	for (let i = 1; i <= daysDiff; i++) {
